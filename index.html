@@ -3,50 +3,54 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>数字化门店 · 组件库 Showcase</title>
+<title>数字化门店 · 组件库 Showcase v3</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#fafbfc;color:#1a1a2e;display:flex;min-height:100vh;line-height:1.6}
 
 /* Sidebar */
-.sidebar{width:250px;height:100vh;position:fixed;left:0;top:0;background:#fff;border-right:1px solid rgba(0,0,0,0.06);overflow-y:auto;z-index:50}
+.sidebar{width:252px;height:100vh;position:fixed;left:0;top:0;background:#fff;border-right:1px solid rgba(0,0,0,0.06);overflow-y:auto;z-index:50;padding-bottom:2rem}
 .sidebar-header{padding:1.25rem 1.25rem 1rem;border-bottom:1px solid rgba(0,0,0,0.06)}
-.sidebar-header h1{font-size:.92rem;font-weight:800;color:#1a1a2e}
-.sidebar-header span{font-size:.62rem;color:#9ca3af;display:block;margin-top:.15rem}
-.sn-cat{padding:.6rem 1.25rem .25rem;font-size:.62rem;font-weight:700;color:#d1d5db;letter-spacing:.03em}
-.sn-link{display:block;padding:.3rem 1.25rem .3rem 1.75rem;font-size:.68rem;color:#6b7280;text-decoration:none;border-left:3px solid transparent;transition:all .12s;line-height:1.4}
+.sidebar-header h1{font-size:.95rem;font-weight:800;color:#1a1a2e}
+.sidebar-header span{font-size:.64rem;color:#9ca3af;display:block;margin-top:.18rem}
+.sn-cat{padding:.7rem 1.25rem .3rem;font-size:.64rem;font-weight:700;color:#d1d5db;letter-spacing:.03em}
+.sn-link{display:block;padding:.32rem 1.25rem .32rem 1.8rem;font-size:.7rem;color:#6b7280;text-decoration:none;border-left:3px solid transparent;transition:all .12s;line-height:1.45}
 .sn-link:hover{color:#6D4AFF;background:rgba(109,74,255,0.03)}
 .sn-link.active{color:#6D4AFF;background:rgba(109,74,255,0.06);border-left-color:#6D4AFF;font-weight:600}
 
 /* Main */
-.main{margin-left:250px;flex:1;padding:2rem;max-width:calc(100% - 250px)}
-.main-hero{margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(0,0,0,0.05)}
-.main-hero h1{font-size:1.4rem;font-weight:800;color:#1a1a2e;margin-bottom:.25rem}
-.main-hero p{font-size:.75rem;color:#6b7280}
+.main{margin-left:252px;flex:1;padding:2.5rem;max-width:calc(100% - 252px)}
+.main-hero{margin-bottom:2.5rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(0,0,0,0.05)}
+.main-hero h1{font-size:1.5rem;font-weight:800;color:#1a1a2e;margin-bottom:.3rem}
+.main-hero p{font-size:.78rem;color:#6b7280;line-height:1.55}
 
 /* Section */
-.sc-section{margin-bottom:2.5rem;scroll-margin-top:1rem}
-.sc-header{display:flex;align-items:center;gap:.5rem;margin-bottom:.3rem}
-.sc-badge{font-size:.58rem;font-weight:700;color:#9ca3af;background:#f3f4f6;padding:.12rem .35rem;border-radius:4px;font-family:monospace}
-.sc-cat{font-size:.58rem;color:#6D4AFF;background:rgba(109,74,255,0.06);padding:.12rem .4rem;border-radius:6px;font-weight:600}
-.sc-title{font-size:1rem;font-weight:700;color:#1a1a2e;margin:.25rem 0 .75rem}
+.sc-section{margin-bottom:0;scroll-margin-top:1.5rem;position:relative}
+.sc-header{display:flex;align-items:center;gap:.5rem;margin-bottom:.35rem}
+.sc-badge{font-size:.6rem;font-weight:700;color:#9ca3af;background:#f3f4f6;padding:.14rem .4rem;border-radius:4px;font-family:monospace}
+.sc-cat{font-size:.6rem;color:#6D4AFF;background:rgba(109,74,255,0.06);padding:.14rem .45rem;border-radius:6px;font-weight:600}
+.sc-title{font-size:1.05rem;font-weight:700;color:#1a1a2e;margin:.3rem 0 .85rem}
+
+/* Gradient Divider between components */
+.sc-divider{height:1px;background:linear-gradient(90deg,transparent,rgba(109,74,255,0.12) 20%,rgba(109,74,255,0.06) 50%,rgba(109,74,255,0.12) 80%,transparent);margin:2rem 0 0;border:none}
 
 /* Blocks */
-.sc-block{margin-bottom:.75rem;padding:1rem;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,0.05)}
-.sc-block-label{font-size:.6rem;font-weight:700;color:#9ca3af;margin-bottom:.5rem;letter-spacing:.03em;display:block}
-.sc-prompt-text{font-size:.72rem;color:#4b5563;line-height:1.65}
-.sc-preview-body{overflow-x:auto}
-.sc-code pre{overflow-x:auto;background:#f8f9fb;padding:.6rem .75rem;border-radius:6px;font-size:.62rem;line-height:1.45;color:#4b5563;max-height:180px;overflow-y:auto}
-.sc-interaction{display:flex;gap:.5rem;align-items:flex-start;margin-top:.5rem}
-.sc-interaction>span:last-child{font-size:.7rem;color:#6b7280;display:block}
+.sc-block{margin-bottom:.85rem;padding:1.15rem;background:#fff;border-radius:12px;border:1px solid rgba(0,0,0,0.05)}
+.sc-block-label{font-size:.64rem;font-weight:700;color:#9ca3af;margin-bottom:.55rem;letter-spacing:.03em;display:flex;align-items:center;gap:.3rem}
+.sc-block-label::before{content:'';display:inline-block;width:3px;height:14px;background:linear-gradient(180deg,#6D4AFF,rgba(109,74,255,.3));border-radius:2px}
+.sc-prompt-text{font-size:.75rem;color:#4b5563;line-height:1.7}
+.sc-preview-body{overflow-x:auto;padding:.25rem 0}
+.sc-code pre{overflow-x:auto;background:#f8f9fb;padding:.7rem .85rem;border-radius:8px;font-size:.65rem;line-height:1.5;color:#4b5563;max-height:200px;overflow-y:auto}
+.sc-interaction{display:flex;gap:.6rem;align-items:flex-start;margin-top:.6rem;padding:.6rem .9rem;background:rgba(109,74,255,0.02);border-radius:8px}
+.sc-interaction>span:last-child{font-size:.72rem;color:#6b7280;display:block;line-height:1.55}
 
 /* Footer */
-.footer{text-align:center;padding:1.5rem;font-size:.65rem;color:#d1d5db;border-top:1px solid rgba(0,0,0,0.04);margin-top:2rem}
+.footer{text-align:center;padding:2rem;font-size:.68rem;color:#d1d5db;border-top:1px solid rgba(0,0,0,0.04);margin-top:1rem}
 
 {COMPONENT_CSS}
 
 /* Responsive */
-@media(max-width:768px){.sidebar{display:none}.main{margin-left:0;max-width:100%;padding:1rem}}
+@media(max-width:768px){.sidebar{display:none}.main{margin-left:0;max-width:100%;padding:1.2rem}.sc-divider{margin:1.2rem 0 0}}
 </style>
 </head>
 <body>
@@ -54,7 +58,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 <nav class="sidebar">
   <div class="sidebar-header">
     <h1>🧩 组件库展示</h1>
-    <span>24 Components · v2.0</span>
+    <span>24 Components · v3.0 · 高保真预览</span>
   </div>
   <div class="sn-cat">🏗️ 布局与结构</div>
 <a class="sn-link" href="#comp-01">comp-01 Hero 主视觉区</a>
@@ -91,7 +95,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 <main class="main">
   <div class="main-hero">
     <h1>数字化门店 · 组件视觉 Showcase</h1>
-    <p>基于 yvonneygb.github.io/digital-store 提炼 · 全部文字统一「演示文字演示文字」· 每个组件含 AI 提示词 + 效果预览 + CSS + 交互说明</p>
+    <p>基于 yvonney.github.io/digital-store 提炼 · 每个组件含 <strong>🤖 AI 提示词</strong> + <strong>📦 效果预览</strong>（高保真CSS还原） + <strong>🎨 CSS</strong> + <strong>🖱️ 交互说明</strong></p>
   </div>
 
   <section class="sc-section" id="comp-01">
@@ -103,27 +107,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">全宽 Hero 区域，纯白背景。标题 clamp(2.5rem,6vw,5rem)，颜色 #1a1a2e，字重 800，letter-spacing -0.02em。副标题 1.15rem，#6b7280，max-width 680px 居中。可选左侧紫色(#6D4AFF)竖线装饰(4px×60px)。整体 flex 垂直居中布局。</div>
+    <div class="sc-prompt-text">全宽 Hero 区域，纯白背景。标题 clamp(2.5rem,6vw,5rem)，颜色 #1a1a2e，字重 800，letter-spacing -0.02em。副标题 1.15rem，#6b7280，max-width 680px 居中。左侧紫色(#6D4AFF)竖线装饰(4px×60px)。整体 flex 垂直居中布局。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-hero">
   <div class="demo-hero-decor"></div>
-  <h1 class="demo-hero-title">演示文字演示文字</h1>
-  <p class="demo-hero-sub">演示文字演示文字、演示文字演示文字、演示文字演示文字——演示文字演示文字</p>
+  <h1 class="demo-hero-title">全域数字化门店</h1>
+  <p class="demo-hero-sub">从单点试点到规模化复制——基于数据驱动的全链路数字化升级</p>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-hero{padding:3rem 1.5rem 2rem;display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border-radius:12px}.demo-hero-decor{width:4px;height:60px;background:#6D4AFF;border-radius:2px;margin-bottom:1rem}.demo-hero-title{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;color:#1a1a2e;letter-spacing:-0.02em;line-height:1.15;margin-bottom:.5rem}.demo-hero-sub{font-size:1.05rem;color:#6b7280;max-width:520px;line-height:1.6}</code></pre>
+    <pre><code>.demo-hero{padding:3.5rem 2rem 2.5rem;display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border-radius:14px}.demo-hero-decor{width:4px;height:60px;background:#6D4AFF;border-radius:2px;margin-bottom:1.2rem}.demo-hero-title{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;color:#1a1a2e;letter-spacing:-0.02em;line-height:1.15;margin-bottom:.6rem}.demo-hero-sub{font-size:1.05rem;color:#6b7280;max-width:540px;line-height:1.6}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>无交互</span>
+    <span>无交互，纯视觉组件</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-02">
   <div class="sc-header">
     <span class="sc-badge">comp-02</span>
@@ -140,25 +147,28 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-shell">
   <div class="demo-sb">
-    <div class="demo-sb-item active"><span>📋</span><span>演示文字</span></div>
-    <div class="demo-sb-item"><span>📊</span><span>演示文字</span></div>
-    <div class="demo-sb-item"><span>🗺️</span><span>演示文字</span></div>
-    <div class="demo-sb-item"><span>⚙️</span><span>演示文字</span></div>
-    <div class="demo-sb-ft">演示文字演示</div>
+    <div class="demo-sb-item active"><span>📋</span><span>目标拆解</span></div>
+    <div class="demo-sb-item"><span>📊</span><span>门店调研</span></div>
+    <div class="demo-sb-item"><span>🗺️</span><span>阻碍剖析</span></div>
+    <div class="demo-sb-item"><span>⚙️</span><span>数据模型</span></div>
+    <div class="demo-sb-ft">QClaw · 2026</div>
   </div>
-  <div class="demo-main"><p style="padding:1.5rem;color:#6b7280;font-size:.82rem">演示文字演示文字</p></div>
+  <div class="demo-main"><p style="padding:1.5rem;color:#6b7280;font-size:.85rem">右侧内容区（iframe 加载子页面）</p></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-shell{display:flex;border:1px solid rgba(0,0,0,0.06);border-radius:10px;overflow:hidden;height:260px;background:#fff}.demo-sb{width:190px;background:#fafbfc;border-right:1px solid rgba(0,0,0,0.06);display:flex;flex-direction:column;padding:.5rem 0;flex-shrink:0}.demo-sb-item{padding:.55rem 1rem;font-size:.75rem;display:flex;align-items:center;gap:.5rem;border-left:3px solid transparent;color:#6b7280;transition:all .15s}.demo-sb-item.active{background:rgba(109,74,255,0.06);color:#6D4AFF;border-left-color:#6D4AFF;font-weight:600}.demo-sb-item:not(.active):hover{background:rgba(109,74,255,0.03)}.demo-sb-ft{margin-top:auto;padding:.5rem;border-top:1px solid rgba(0,0,0,0.04);font-size:.6rem;color:#d1d5db;text-align:center}.demo-main{flex:1;background:#fff}</code></pre>
+    <pre><code>.demo-shell{display:flex;border:1px solid rgba(0,0,0,0.06);border-radius:10px;overflow:hidden;height:280px;background:#fff}.demo-sb{width:200px;background:#fafbfc;border-right:1px solid rgba(0,0,0,0.06);display:flex;flex-direction:column;padding:.5rem 0;flex-shrink:0}.demo-sb-item{padding:.6rem 1.1rem;font-size:.78rem;display:flex;align-items:center;gap:.5rem;border-left:3px solid transparent;color:#6b7280;transition:all .15s}.demo-sb-item.active{background:rgba(109,74,255,0.06);color:#6D4AFF;border-left-color:#6D4AFF;font-weight:600}.demo-sb-item:not(.active):hover{background:rgba(109,74,255,0.03)}.demo-sb-ft{margin-top:auto;padding:.6rem;border-top:1px solid rgba(0,0,0,0.04);font-size:.65rem;color:#d1d5db;text-align:center}.demo-main{flex:1;background:#fff}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>点击菜单项切换 iframe 内容 + 高亮状态；移动端汉堡按钮展开/收起侧边栏；遮罩层覆盖背景</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-12">
   <div class="sc-header">
     <span class="sc-badge">comp-12</span>
@@ -174,22 +184,25 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-bento">
-  <div class="demo-bento-card demo-bento-2x1"><strong>演示文字演示</strong><p>演示文字演示文字</p><div class="demo-bento-badge">演示文字</div></div>
-  <div class="demo-bento-card"><strong>演示文字</strong><p>演示文字演示文字</p></div>
-  <div class="demo-bento-card"><strong>演示文字</strong><p>演示文字演示文字</p></div>
-  <div class="demo-bento-card demo-bento-2x1"><strong>演示文字演示</strong><div class="demo-bento-chart"><span class="demo-bento-bar" style="width:65%"></span><span class="demo-bento-bar" style="width:88%"></span><span class="demo-bento-bar" style="width:42%"></span></div></div>
+  <div class="demo-bento-card demo-bento-2x1"><strong>📊 核心数据面板</strong><p>基于数据驱动的全链路数字化升级</p><div class="demo-bento-badge">核心指标</div></div>
+  <div class="demo-bento-card"><strong>📈 转化率</strong><p>78.5%</p></div>
+  <div class="demo-bento-card"><strong>🏪 覆盖门店</strong><p>34 城 / 128 店</p></div>
+  <div class="demo-bento-card demo-bento-2x1"><strong>📉 月度趋势</strong><div class="demo-bento-chart"><span class="demo-bento-bar" style="width:65%"></span><span class="demo-bento-bar" style="width:88%"></span><span class="demo-bento-bar" style="width:42%"></span><span class="demo-bento-bar" style="width:73%"></span></div></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(90px,auto);gap:.6rem}.demo-bento-card{background:#fff;border-radius:16px;padding:1rem;box-shadow:0 2px 12px rgba(0,0,0,0.03);border:1px solid rgba(0,0,0,0.04)}.demo-bento-card strong{font-size:.8rem;color:#1a1a2e;display:block;margin-bottom:.25rem}.demo-bento-card p{font-size:.65rem;color:#6b7280;margin:0}.demo-bento-2x1{grid-column:span 2}.demo-bento-badge{padding:.15rem .45rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.6rem;font-weight:600;border-radius:8px;display:inline-block;margin-top:.3rem}.demo-bento-chart{margin-top:.4rem}.demo-bento-bar{display:block;height:6px;background:linear-gradient(90deg,#6D4AFF,rgba(109,74,255,0.3));border-radius:3px;margin-bottom:.3rem}</code></pre>
+    <pre><code>.demo-bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(100px,auto);gap:.7rem}.demo-bento-card{background:#fff;border-radius:16px;padding:1.1rem;box-shadow:0 2px 12px rgba(0,0,0,0.03);border:1px solid rgba(0,0,0,0.04)}.demo-bento-card strong{font-size:.85rem;color:#1a1a2e;display:block;margin-bottom:.35rem}.demo-bento-card p{font-size:.72rem;color:#6b7280;margin:0}.demo-bento-2x1{grid-column:span 2}.demo-bento-badge{padding:.2rem .55rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.68rem;font-weight:600;border-radius:8px;display:inline-block;margin-top:.4rem}.demo-bento-chart{margin-top:.5rem}.demo-bento-bar{display:block;height:8px;background:linear-gradient(90deg,#6D4AFF,rgba(109,74,255,0.25));border-radius:4px;margin-bottom:.35rem}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>reveal 渐显；hover 卡片阴影加深</span>
+    <span>reveal 渐显；hover 卡片阴影加深；大卡放大数据展示</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-04">
   <div class="sc-header">
     <span class="sc-badge">comp-04</span>
@@ -207,23 +220,26 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-preview-body"><div class="demo-tl-wrap">
   <div class="demo-tl-line"></div>
   <div class="demo-tl-cards">
-    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">演示文字</span><div class="demo-tl-body"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
-    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">演示文字</span><div class="demo-tl-body"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
-    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">演示文字</span><div class="demo-tl-body"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
-    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">演示文字</span><div class="demo-tl-body"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
+    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">7月</span><div class="demo-tl-body"><strong>启动阶段</strong><p>完成MBO目标拆解与基线调研</p></div></div>
+    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">8月</span><div class="demo-tl-body"><strong>试点验证</strong><p>佛山3家门店数字化改造上线</p></div></div>
+    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">10月</span><div class="demo-tl-body"><strong>规模复制</strong><p>广州/深圳15家门店批量推广</p></div></div>
+    <div class="demo-tl-card"><div class="demo-tl-dot"></div><span class="demo-tl-mo">12月</span><div class="demo-tl-body"><strong>全量覆盖</strong><p>34城128家门店数字化完成</p></div></div>
   </div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-tl-wrap{overflow-x:auto;padding:1rem 0}.demo-tl-line{height:2px;background:linear-gradient(90deg,transparent,rgba(109,74,255,0.25) 10%,rgba(109,74,255,0.12) 50%,rgba(109,74,255,0.25) 90%,transparent);margin-bottom:1.8rem}.demo-tl-cards{display:flex;gap:1rem;position:relative;margin-top:-2.3rem;min-width:max-content}.demo-tl-card{position:relative;padding-top:1.5rem;min-width:140px}.demo-tl-dot{width:9px;height:9px;background:#6D4AFF;border-radius:50%;position:absolute;top:-.25rem;left:50%;transform:translateX(-50%)}.demo-tl-mo{position:absolute;top:-1.4rem;left:50%;transform:translateX(-50%);font-size:.65rem;font-weight:600;color:#9ca3af}.demo-tl-body{padding:.5rem .6rem;background:#fff;border-radius:8px;border:1px solid rgba(0,0,0,0.05);font-size:.7rem}.demo-tl-body strong{color:#1a1a2e;font-size:.7rem}.demo-tl-body p{color:#6b7280;font-size:.62rem;margin:.15rem 0 0}</code></pre>
+    <pre><code>.demo-tl-wrap{overflow-x:auto;padding:1.2rem 0}.demo-tl-line{height:2px;background:linear-gradient(90deg,transparent,rgba(109,74,255,0.25) 10%,rgba(109,74,255,0.12) 50%,rgba(109,74,255,0.25) 90%,transparent);margin-bottom:2rem}.demo-tl-cards{display:flex;gap:1.2rem;position:relative;margin-top:-2.5rem;min-width:max-content}.demo-tl-card{position:relative;padding-top:1.6rem;min-width:160px}.demo-tl-dot{width:10px;height:10px;background:#6D4AFF;border-radius:50%;position:absolute;top:-.3rem;left:50%;transform:translateX(-50%);z-index:2}.demo-tl-mo{position:absolute;top:-1.6rem;left:50%;transform:translateX(-50%);font-size:.7rem;font-weight:600;color:#9ca3af;white-space:nowrap}.demo-tl-body{padding:.6rem .75rem;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,0.05);font-size:.75rem;box-shadow:0 2px 8px rgba(0,0,0,0.02)}.demo-tl-body strong{color:#1a1a2e;font-size:.75rem;display:block}.demo-tl-body p{color:#6b7280;font-size:.65rem;margin:.2rem 0 0}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>水平滚动查看；IntersectionObserver 触发 clip-path 逐段从左到右展开；各卡片 delay 递增 0.25s/0.6s/1.0s</span>
+    <span>水平滚动查看；IntersectionObserver 触发 clip-path 逐段从左到右展开；各卡片 delay 递增</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-05">
   <div class="sc-header">
     <span class="sc-badge">comp-05</span>
@@ -238,27 +254,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
-    <div class="sc-preview-body"><div style="margin-bottom:.8rem;display:flex;gap:.4rem">
-  <span class="demo-ptab active">演示文字</span>
-  <span class="demo-ptab">演示文字</span>
-  <span class="demo-ptab">演示文字</span>
+    <div class="sc-preview-body"><div style="margin-bottom:.8rem;display:flex;gap:.5rem">
+  <span class="demo-ptab active">种子培育期</span>
+  <span class="demo-ptab">规模复制期</span>
+  <span class="demo-ptab">生态共建期</span>
 </div>
 <div class="demo-gantt-list">
-  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
-  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
-  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>演示文字演示</strong><p>演示文字演示文字</p></div></div>
+  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>MBO 目标拆解</strong><p>基于数据驱动的全链路数字化升级，明确KPI与里程碑</p></div></div>
+  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>30 因素权重建模</strong><p>四层同心环布局，识别关键驱动因子</p></div></div>
+  <div class="demo-gantt-item"><span class="demo-gantt-dot"></span><div class="demo-gantt-card"><strong>数字化方案设计</strong><p>基于因子权重输出门店改造方案</p></div></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-ptab{padding:.3rem .8rem;border-radius:18px;font-size:.68rem;font-weight:600;cursor:default;border:1px solid rgba(0,0,0,0.06);color:#6b7280;transition:all .15s}.demo-ptab.active{background:rgba(109,74,255,0.08);color:#6D4AFF;border-color:transparent}.demo-gantt-list{padding-left:1rem;border-left:2px dashed rgba(109,74,255,0.15);position:relative}.demo-gantt-item{position:relative;padding:.5rem 0 .5rem 1.2rem}.demo-gantt-dot{position:absolute;left:-1.4rem;top:.72rem;width:8px;height:8px;border-radius:50%;background:#6D4AFF;border:2px solid #fff;box-shadow:0 0 0 1px rgba(109,74,255,0.2)}.demo-gantt-card{padding:.5rem .7rem;background:#fff;border-radius:8px;border:1px solid rgba(0,0,0,0.05);transition:transform .2s,box-shadow .2s}.demo-gantt-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,0.06)}.demo-gantt-card strong{font-size:.72rem;color:#1a1a2e}.demo-gantt-card p{font-size:.62rem;color:#6b7280;margin:.1rem 0 0}</code></pre>
+    <pre><code>.demo-ptab{padding:.35rem .9rem;border-radius:20px;font-size:.72rem;font-weight:600;cursor:default;border:1px solid rgba(0,0,0,0.06);color:#6b7280;transition:all .15s}.demo-ptab.active{background:rgba(109,74,255,0.08);color:#6D4AFF;border-color:transparent}.demo-gantt-list{padding-left:1.2rem;border-left:2px dashed rgba(109,74,255,0.15);position:relative}.demo-gantt-item{position:relative;padding:.55rem 0 .55rem 1.4rem}.demo-gantt-dot{position:absolute;left:-1.5rem;top:.78rem;width:10px;height:10px;border-radius:50%;background:#6D4AFF;border:2px solid #fff;box-shadow:0 0 0 1px rgba(109,74,255,0.2)}.demo-gantt-card{padding:.6rem .8rem;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,0.05);transition:transform .2s,box-shadow .2s}.demo-gantt-card:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,0,0,0.06)}.demo-gantt-card strong{font-size:.78rem;color:#1a1a2e;display:block}.demo-gantt-card p{font-size:.68rem;color:#6b7280;margin:.12rem 0 0}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>点击阶段标签切换里程碑卡片组(transition 0.4s)；卡片 hover 上浮 + 阴影</span>
+    <span>点击阶段标签切换里程碑卡片组(transition 0.4s)；卡片 hover 上浮 + 阴影增强</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-06">
   <div class="sc-header">
     <span class="sc-badge">comp-06</span>
@@ -277,7 +296,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="demo-map-box">
     <svg viewBox="0 0 320 240" class="demo-map-svg">
       <path d="M110,50 L210,50 L240,90 L230,160 L160,210 L90,200 L70,140 L80,70 Z" fill="#f8f9ff" stroke="rgba(109,74,255,0.18)" stroke-width="1.5" stroke-dasharray="4 2"/>
-      <circle cx="160" cy="135" r="7" fill="#6D4AFF"><animate attributeName="r" values="6;9;6" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="160" cy="135" r="7" fill="#6D4AFF"><animate attributeName="r" values="6;10;6" dur="2s" repeatCount="indefinite"/></circle>
       <circle cx="125" cy="100" r="5" fill="rgba(109,74,255,0.5)"/>
       <circle cx="185" cy="85" r="5.5" fill="rgba(109,74,255,0.5)"/>
       <circle cx="145" cy="175" r="4.5" fill="rgba(109,74,255,0.5)"/>
@@ -291,9 +310,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   </div>
   <div class="demo-map-carousel">
     <div class="demo-mc-card">
-      <div class="demo-mc-name">演示文字</div>
+      <div class="demo-mc-name">佛山 · 试点</div>
       <div class="demo-mc-num">12</div>
-      <span class="demo-mc-tag">演示文字</span>
+      <span class="demo-mc-tag">核心指标</span>
     </div>
     <div class="demo-mc-dots"><span class="demo-mc-dot"></span><span class="demo-mc-dot active"></span><span class="demo-mc-dot"></span></div>
   </div>
@@ -302,13 +321,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-map-row{display:flex;gap:.75rem;align-items:center}.demo-map-box{flex:1}.demo-map-svg{width:100%;height:auto;max-height:220px}.demo-map-carousel{width:45%}.demo-mc-card{padding:.75rem;background:#fff;border-radius:10px;border:1.5px solid rgba(109,74,255,0.15);text-align:center;box-shadow:0 4px 16px rgba(0,0,0,0.04)}.demo-mc-name{font-size:.72rem;font-weight:700;color:#1a1a2e}.demo-mc-num{font-size:1.6rem;font-weight:800;color:#6D4AFF;line-height:1.2}.demo-mc-tag{padding:.12rem .45rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.6rem;font-weight:600;border-radius:8px}.demo-mc-dots{display:flex;gap:.3rem;justify-content:center;margin-top:.5rem}.demo-mc-dot{width:5px;height:5px;border-radius:50%;background:#d1d5db}.demo-mc-dot.active{background:#6D4AFF;width:14px;border-radius:3px}</code></pre>
+    <pre><code>.demo-map-row{display:flex;gap:.75rem;align-items:center}.demo-map-box{flex:1}.demo-map-svg{width:100%;height:auto;max-height:240px}.demo-map-carousel{width:45%}.demo-mc-card{padding:.8rem;background:#fff;border-radius:12px;border:1.5px solid rgba(109,74,255,0.15);text-align:center;box-shadow:0 4px 20px rgba(0,0,0,0.04)}.demo-mc-name{font-size:.78rem;font-weight:700;color:#1a1a2e}.demo-mc-num{font-size:1.8rem;font-weight:800;color:#6D4AFF;line-height:1.2}.demo-mc-tag{padding:.15rem .55rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.65rem;font-weight:600;border-radius:8px}.demo-mc-dots{display:flex;gap:.35rem;justify-content:center;margin-top:.6rem}.demo-mc-dot{width:6px;height:6px;border-radius:50%;background:#d1d5db}.demo-mc-dot.active{background:#6D4AFF;width:16px;border-radius:3px}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 城市圆点放大+发光+tooltip；抛物线连线；右侧轮播卡片；圆点导航；脉冲动画</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-08">
   <div class="sc-header">
     <span class="sc-badge">comp-08</span>
@@ -324,35 +346,38 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-radar-wrap">
-  <svg viewBox="0 0 220 220" class="demo-radar-svg">
-    <circle cx="110" cy="110" r="78" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="110" cy="110" r="52" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="110" cy="110" r="26" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <line x1="110" y1="110" x2="110" y2="32" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
-    <line x1="110" y1="110" x2="184" y2="69" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
-    <line x1="110" y1="110" x2="155" y2="174" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
-    <line x1="110" y1="110" x2="65" y2="174" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
-    <line x1="110" y1="110" x2="36" y2="69" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
-    <polygon points="110,48 172,80 142,165 78,165 48,80" fill="rgba(109,74,255,0.1)" stroke="#6D4AFF" stroke-width="1.5"/>
-    <polygon points="110,58 163,86 137,158 83,158 57,86" fill="rgba(59,130,246,0.08)" stroke="#3b82f6" stroke-width="1.2" stroke-dasharray="3 2"/>
-    <text x="110" y="24" text-anchor="middle" font-size="8" fill="#6b7280" font-weight="500">演示文字</text>
-    <text x="195" y="66" text-anchor="middle" font-size="8" fill="#6b7280" font-weight="500">演示文字</text>
-    <text x="164" y="186" text-anchor="middle" font-size="8" fill="#6b7280" font-weight="500">演示文字</text>
-    <text x="56" y="186" text-anchor="middle" font-size="8" fill="#6b7280" font-weight="500">演示文字</text>
-    <text x="24" y="66" text-anchor="middle" font-size="8" fill="#6b7280" font-weight="500">演示文字</text>
+  <svg viewBox="0 0 240 240" class="demo-radar-svg">
+    <circle cx="120" cy="120" r="85" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="120" cy="120" r="57" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="120" cy="120" r="28" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <line x1="120" y1="120" x2="120" y2="35" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
+    <line x1="120" y1="120" x2="200" y2="75" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
+    <line x1="120" y1="120" x2="170" y2="190" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
+    <line x1="120" y1="120" x2="70" y2="190" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
+    <line x1="120" y1="120" x2="40" y2="75" stroke="rgba(0,0,0,0.06)" stroke-width=".8" stroke-dasharray="3 3"/>
+    <polygon points="120,52 186,82 154,180 86,180 54,82" fill="rgba(109,74,255,0.1)" stroke="#6D4AFF" stroke-width="1.5"/>
+    <polygon points="120,62 176,88 148,172 92,172 64,88" fill="rgba(59,130,246,0.08)" stroke="#3b82f6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="120" y="24" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="600">覆盖率</text>
+    <text x="215" y="72" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="600">转化率</text>
+    <text x="178" y="206" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="600">满意度</text>
+    <text x="62" y="206" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="600">留存率</text>
+    <text x="22" y="72" text-anchor="middle" font-size="9" fill="#6b7280" font-weight="600">活跃度</text>
   </svg>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-radar-wrap{display:flex;justify-content:center;padding:.5rem 0}.demo-radar-svg{width:100%;max-width:280px;height:auto}</code></pre>
+    <pre><code>.demo-radar-wrap{display:flex;justify-content:center;padding:.5rem 0}.demo-radar-svg{width:100%;max-width:320px;height:auto}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>静态 SVG；可选 hover 多边形高亮其余半透明；tooltip 显示数值</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-09">
   <div class="sc-header">
     <span class="sc-badge">comp-09</span>
@@ -368,35 +393,39 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-rings-bg">
-  <svg viewBox="0 0 340 280" class="demo-rings-svg">
-    <circle cx="170" cy="130" r="95" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="170" cy="130" r="75" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="170" cy="130" r="55" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="170" cy="130" r="35" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
-    <circle cx="170" cy="130" r="6" fill="#6D4AFF"/>
-    <!-- inner ring -->
-    <circle cx="170" cy="35" r="7" fill="rgba(109,74,255,0.7)"/><circle cx="112" cy="53" r="7.5" fill="rgba(109,74,255,0.7)"/><circle cx="82" cy="108" r="7" fill="rgba(109,74,255,0.7)"/><circle cx="258" cy="108" r="7" fill="rgba(109,74,255,0.7)"/><circle cx="228" cy="53" r="7.5" fill="rgba(109,74,255,0.7)"/>
+  <svg viewBox="0 0 360 300" class="demo-rings-svg">
+    <circle cx="180" cy="140" r="100" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="180" cy="140" r="80" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="180" cy="140" r="58" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="180" cy="140" r="36" fill="none" stroke="rgba(109,74,255,0.06)" stroke-width="1"/>
+    <circle cx="180" cy="140" r="7" fill="#6D4AFF"/>
+    <!-- inner ring: high weight -->
+    <circle cx="180" cy="40" r="8" fill="rgba(109,74,255,0.7)"/><circle cx="117" cy="60" r="7.5" fill="rgba(109,74,255,0.65)"/><circle cx="86" cy="115" r="8" fill="rgba(109,74,255,0.7)"/><circle cx="274" cy="115" r="7.5" fill="rgba(109,74,255,0.65)"/><circle cx="243" cy="60" r="8" fill="rgba(109,74,255,0.7)"/>
     <!-- mid-inner -->
-    <circle cx="170" cy="55" r="5.5" fill="rgba(109,74,255,0.4)"/><circle cx="130" cy="65" r="5" fill="rgba(109,74,255,0.4)"/><circle cx="104" cy="108" r="5.5" fill="rgba(109,74,255,0.4)"/><circle cx="236" cy="108" r="5.5" fill="rgba(109,74,255,0.4)"/><circle cx="210" cy="65" r="5" fill="rgba(109,74,255,0.4)"/>
+    <circle cx="180" cy="60" r="5.5" fill="rgba(109,74,255,0.4)"/><circle cx="138" cy="72" r="5" fill="rgba(109,74,255,0.38)"/><circle cx="110" cy="115" r="5.5" fill="rgba(109,74,255,0.4)"/><circle cx="250" cy="115" r="5" fill="rgba(109,74,255,0.38)"/><circle cx="222" cy="72" r="5.5" fill="rgba(109,74,255,0.4)"/>
     <!-- mid-outer -->
-    <circle cx="175" cy="75" r="4" fill="rgba(109,74,255,0.2)"/><circle cx="147" cy="80" r="3.5" fill="rgba(109,74,255,0.2)"/><circle cx="125" cy="115" r="4" fill="rgba(109,74,255,0.2)"/><circle cx="215" cy="115" r="3.5" fill="rgba(109,74,255,0.2)"/><circle cx="193" cy="80" r="4" fill="rgba(109,74,255,0.2)"/>
+    <circle cx="185" cy="82" r="4" fill="rgba(109,74,255,0.2)"/><circle cx="155" cy="85" r="3.5" fill="rgba(109,74,255,0.18)"/><circle cx="130" cy="125" r="4" fill="rgba(109,74,255,0.2)"/><circle cx="230" cy="125" r="3.5" fill="rgba(109,74,255,0.18)"/><circle cx="205" cy="85" r="4" fill="rgba(109,74,255,0.2)"/>
     <!-- axis -->
-    <line x1="85" y1="225" x2="255" y2="225" stroke="rgba(0,0,0,0.12)" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="78" y="230" font-size="7" fill="#9ca3af">演示</text>
-    <text x="290" y="230" font-size="7" fill="#9ca3af">演示</text>
+    <line x1="90" y1="242" x2="270" y2="242" stroke="rgba(0,0,0,0.12)" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="80" y="248" font-size="8" fill="#9ca3af">弱</text>
+    <text x="292" y="248" font-size="8" fill="#9ca3af">强</text>
+    <text x="175" y="248" font-size="7" fill="#d1d5db">← 相关性 →</text>
   </svg>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-rings-bg{display:flex;justify-content:center;padding:.5rem 0}.demo-rings-svg{width:100%;max-width:360px;height:auto}</code></pre>
+    <pre><code>.demo-rings-bg{display:flex;justify-content:center;padding:.5rem 0}.demo-rings-svg{width:100%;max-width:420px;height:auto}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>散点 hover 放大 1.5 倍 + tooltip(因子名+权重分)；中心圆点 hover 显示主题描述</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-10">
   <div class="sc-header">
     <span class="sc-badge">comp-10</span>
@@ -414,26 +443,39 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-preview-body"><div class="demo-dash-grid">
   <div class="demo-dash-card">
     <div class="demo-dc-icon">📊</div>
-    <div class="demo-dc-title">演示文字</div>
-    <div class="demo-stat-ring"><svg viewBox="0 0 80 80" width="70" height="70"><circle cx="40" cy="40" r="32" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="6"/><circle cx="40" cy="40" r="32" fill="none" stroke="#6D4AFF" stroke-width="6" stroke-dasharray="150 201" stroke-linecap="round" transform="rotate(-90 40 40)"/></svg><div class="demo-sr-val">78%</div></div>
+    <div class="demo-dc-title">门店覆盖率</div>
+    <div class="demo-stat-ring"><svg viewBox="0 0 80 80" width="80" height="80"><circle cx="40" cy="40" r="32" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="6"/><circle cx="40" cy="40" r="32" fill="none" stroke="#6D4AFF" stroke-width="6" stroke-dasharray="160 201" stroke-linecap="round" transform="rotate(-90 40 40)"/></svg><div class="demo-sr-val">78%</div></div>
   </div>
   <div class="demo-dash-card">
     <div class="demo-dc-icon">📈</div>
-    <div class="demo-dc-title">演示文字</div>
-    <div class="demo-bars"><div class="demo-bar-i"><div class="demo-bar-f" style="width:85%"></div></div><div class="demo-bar-i"><div class="demo-bar-f" style="width:92%"></div></div><div class="demo-bar-i"><div class="demo-bar-f" style="width:60%"></div></div></div>
+    <div class="demo-dc-title">月度增长趋势</div>
+    <div class="demo-bars"><div class="demo-bar-i"><div class="demo-bar-f" style="width:85%"></div></div><div class="demo-bar-i"><div class="demo-bar-f" style="width:92%"></div></div><div class="demo-bar-i"><div class="demo-bar-f" style="width:60%"></div></div><div class="demo-bar-i"><div class="demo-bar-f" style="width:78%"></div></div></div>
+  </div>
+  <div class="demo-dash-card">
+    <div class="demo-dc-icon">🎯</div>
+    <div class="demo-dc-title">客户满意度</div>
+    <div class="demo-stat-ring"><svg viewBox="0 0 80 80" width="80" height="80"><circle cx="40" cy="40" r="32" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="6"/><circle cx="40" cy="40" r="32" fill="none" stroke="#10b981" stroke-width="6" stroke-dasharray="185 201" stroke-linecap="round" transform="rotate(-90 40 40)"/></svg><div class="demo-sr-val" style="color:#10b981">92%</div></div>
+  </div>
+  <div class="demo-dash-card">
+    <div class="demo-dc-icon">⚡</div>
+    <div class="demo-dc-title">响应时效</div>
+    <div class="demo-stat-ring"><svg viewBox="0 0 80 80" width="80" height="80"><circle cx="40" cy="40" r="32" fill="none" stroke="rgba(0,0,0,0.06)" stroke-width="6"/><circle cx="40" cy="40" r="32" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="120 201" stroke-linecap="round" transform="rotate(-90 40 40)"/></svg><div class="demo-sr-val" style="color:#f59e0b">60%</div></div>
   </div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.demo-dash-card{background:rgba(255,255,255,0.7);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.3);border-radius:14px;padding:1rem;text-align:center}.demo-dc-icon{font-size:1.2rem;margin-bottom:.2rem}.demo-dc-title{font-size:.65rem;color:#9ca3af;font-weight:600;margin-bottom:.5rem}.demo-stat-ring{position:relative;width:80px;height:80px;margin:0 auto}.demo-sr-val{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:700;color:#6D4AFF}.demo-bars{padding:.3rem 0}.demo-bar-i{height:6px;background:rgba(0,0,0,0.05);border-radius:3px;margin-bottom:.35rem;overflow:hidden}.demo-bar-f{height:100%;border-radius:3px;background:linear-gradient(90deg,#6D4AFF,#8B6BFF)}</code></pre>
+    <pre><code>.demo-dash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}.demo-dash-card{background:rgba(255,255,255,0.7);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.3);border-radius:14px;padding:1.1rem;text-align:center}.demo-dc-icon{font-size:1.3rem;margin-bottom:.25rem}.demo-dc-title{font-size:.7rem;color:#9ca3af;font-weight:600;margin-bottom:.6rem}.demo-stat-ring{position:relative;width:80px;height:80px;margin:0 auto}.demo-sr-val{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:700;color:#6D4AFF}.demo-bars{padding:.3rem 0}.demo-bar-i{height:7px;background:rgba(0,0,0,0.05);border-radius:3px;margin-bottom:.4rem;overflow:hidden}.demo-bar-f{height:100%;border-radius:3px;background:linear-gradient(90deg,#6D4AFF,#8B6BFF)}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>data-value 动态配置数值；环形图 animated stroke-dashoffset；hover 卡阴影增强</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-17">
   <div class="sc-header">
     <span class="sc-badge">comp-17</span>
@@ -449,22 +491,25 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-metrics">
-  <div class="demo-m-row"><span class="demo-m-label">演示文字 A</span><div class="demo-m-track"><div class="demo-m-fill" style="width:88%"></div></div><span class="demo-m-val">88%</span></div>
-  <div class="demo-m-row"><span class="demo-m-label">演示文字 B</span><div class="demo-m-track"><div class="demo-m-fill" style="width:65%"></div></div><span class="demo-m-val">65%</span></div>
-  <div class="demo-m-row"><span class="demo-m-label">演示文字 C</span><div class="demo-m-track"><div class="demo-m-fill" style="width:93%"></div></div><span class="demo-m-val">93%</span></div>
-  <div class="demo-m-row"><span class="demo-m-label">演示文字 D</span><div class="demo-m-track"><div class="demo-m-fill" style="width:42%"></div></div><span class="demo-m-val">42%</span></div>
+  <div class="demo-m-row"><span class="demo-m-label">门店覆盖率</span><div class="demo-m-track"><div class="demo-m-fill" style="width:88%"></div></div><span class="demo-m-val">88%</span></div>
+  <div class="demo-m-row"><span class="demo-m-label">客户满意度</span><div class="demo-m-track"><div class="demo-m-fill" style="width:92%"></div></div><span class="demo-m-val">92%</span></div>
+  <div class="demo-m-row"><span class="demo-m-label">数字化率</span><div class="demo-m-track"><div class="demo-m-fill" style="width:65%"></div></div><span class="demo-m-val">65%</span></div>
+  <div class="demo-m-row"><span class="demo-m-label">培训完成率</span><div class="demo-m-track"><div class="demo-m-fill" style="width:73%"></div></div><span class="demo-m-val">73%</span></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-m-row{display:flex;align-items:center;gap:.6rem;margin-bottom:.55rem}.demo-m-label{font-size:.72rem;color:#4b5563;min-width:58px}.demo-m-track{flex:1;height:6px;background:rgba(0,0,0,0.05);border-radius:3px;overflow:hidden}.demo-m-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,#6D4AFF,#8B6BFF)}.demo-m-val{font-size:.72rem;font-weight:700;color:#6D4AFF;min-width:36px;text-align:right}</code></pre>
+    <pre><code>.demo-m-row{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem}.demo-m-label{font-size:.78rem;color:#4b5563;min-width:72px;font-weight:500}.demo-m-track{flex:1;height:7px;background:rgba(0,0,0,0.05);border-radius:4px;overflow:hidden}.demo-m-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,#6D4AFF,#8B6BFF);transition:width 1s ease}.demo-m-val{font-size:.78rem;font-weight:700;color:#6D4AFF;min-width:40px;text-align:right}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>IntersectionObserver 触发 fill 条从 0 动画过渡到目标宽度</span>
+    <span>IntersectionObserver 触发 fill 条从 0 动画过渡到目标宽度(1s ease)</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-18">
   <div class="sc-header">
     <span class="sc-badge">comp-18</span>
@@ -480,27 +525,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-tree">
-  <div class="demo-tree-banner">演示文字演示文字</div>
-  <div style="text-align:center;color:rgba(109,74,255,0.25);font-size:1rem;padding:.3rem">▼</div>
+  <div class="demo-tree-banner">全域数字化门店：基于数据驱动的全链路数字化升级</div>
+  <div style="text-align:center;color:rgba(109,74,255,0.22);font-size:1.1rem;padding:.35rem">▼</div>
   <div class="demo-pillars">
-    <div class="demo-plr"><div class="demo-plr-title">演示文字演</div><p>演示文字演示文字</p><span class="demo-plr-mod purple">演示文</span></div>
-    <div class="demo-plr"><div class="demo-plr-title">演示文字演</div><p>演示文字演示文字</p><span class="demo-plr-mod green">演示文</span></div>
-    <div class="demo-plr"><div class="demo-plr-title">演示文字演</div><p>演示文字演示文字</p><span class="demo-plr-mod blue">演示文</span></div>
-    <div class="demo-plr"><div class="demo-plr-title">演示文字演</div><p>演示文字演示文字</p><span class="demo-plr-mod orange">演示文</span></div>
-    <div class="demo-plr"><div class="demo-plr-title">演示文字演</div><p>演示文字演示文字</p><span class="demo-plr-mod purple">演示文</span></div>
+    <div class="demo-plr"><div class="demo-plr-title">渠道覆盖</div><p>线上+线下全渠道触达</p><span class="demo-plr-mod purple">CRM</span></div>
+    <div class="demo-plr"><div class="demo-plr-title">数据中台</div><p>统一数据资产底座</p><span class="demo-plr-mod green">CDP</span></div>
+    <div class="demo-plr"><div class="demo-plr-title">智能运营</div><p>AI驱动的自动化运营</p><span class="demo-plr-mod blue">AI</span></div>
+    <div class="demo-plr"><div class="demo-plr-title">体验升级</div><p>全链路客户体验优化</p><span class="demo-plr-mod orange">UX</span></div>
+    <div class="demo-plr"><div class="demo-plr-title">组织变革</div><p>数字化组织能力建设</p><span class="demo-plr-mod purple">HR</span></div>
   </div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-tree{max-width:650px;margin:0 auto}.demo-tree-banner{text-align:center;padding:1rem;background:linear-gradient(135deg,rgba(109,74,255,0.06),rgba(109,74,255,0.02));border-radius:14px;font-size:.88rem;font-weight:700;color:#1a1a2e}.demo-pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}.demo-plr{text-align:center;padding:.4rem;transition:transform .2s}.demo-plr:hover{transform:translateY(-2px)}.demo-plr-title{font-size:.7rem;font-weight:700;color:#1a1a2e;border-bottom:2px solid rgba(109,74,255,0.12);padding-bottom:.3rem;margin-bottom:.25rem}.demo-plr p{font-size:.58rem;color:#6b7280;margin:.1rem 0;line-height:1.3}.demo-plr-mod{display:inline-block;padding:.12rem .4rem;border-radius:8px;font-size:.55rem;font-weight:600}.demo-plr-mod.purple{background:rgba(109,74,255,0.08);color:#6D4AFF}.demo-plr-mod.green{background:rgba(16,185,129,0.08);color:#10b981}.demo-plr-mod.blue{background:rgba(59,130,246,0.08);color:#3b82f6}.demo-plr-mod.orange{background:rgba(245,158,11,0.08);color:#f59e0b}</code></pre>
+    <pre><code>.demo-tree{max-width:700px;margin:0 auto}.demo-tree-banner{text-align:center;padding:1.2rem;background:linear-gradient(135deg,rgba(109,74,255,0.06),rgba(109,74,255,0.02));border-radius:14px;font-size:.92rem;font-weight:700;color:#1a1a2e}.demo-pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem;margin-top:.2rem}.demo-plr{text-align:center;padding:.5rem;transition:transform .2s;border-right:1px dashed rgba(0,0,0,0.06)}.demo-plr:last-child{border-right:none}.demo-plr:hover{transform:translateY(-2px)}.demo-plr-title{font-size:.75rem;font-weight:700;color:#1a1a2e;border-bottom:2px solid rgba(109,74,255,0.12);padding-bottom:.35rem;margin-bottom:.3rem}.demo-plr p{font-size:.62rem;color:#6b7280;margin:.15rem 0;line-height:1.35}.demo-plr-mod{display:inline-block;padding:.15rem .45rem;border-radius:8px;font-size:.6rem;font-weight:600;margin-top:.2rem}.demo-plr-mod.purple{background:rgba(109,74,255,0.08);color:#6D4AFF}.demo-plr-mod.green{background:rgba(16,185,129,0.08);color:#10b981}.demo-plr-mod.blue{background:rgba(59,130,246,0.08);color:#3b82f6}.demo-plr-mod.orange{background:rgba(245,158,11,0.08);color:#f59e0b}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>reveal 动画逐列渐显；hover 支柱列轻微上浮；模块标签 hover 高亮</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-03">
   <div class="sc-header">
     <span class="sc-badge">comp-03</span>
@@ -517,23 +565,26 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-auth-wrap">
   <div class="demo-auth-card">
-    <div style="font-size:2rem;text-align:center;margin-bottom:.5rem">🔒</div>
-    <input class="demo-auth-inp" type="password" placeholder="••••••••" value="demo2026" readonly>
-    <button class="demo-auth-btn" onclick="alert('✓')">演示文字</button>
-    <p class="demo-auth-hint">演示文字演示文字</p>
+    <div style="font-size:2.2rem;text-align:center;margin-bottom:.6rem">🔒</div>
+    <input class="demo-auth-inp" type="password" placeholder="••••••••" value="digital2026" readonly>
+    <button class="demo-auth-btn">验证进入</button>
+    <p class="demo-auth-hint">请输入访问密码以查看内容</p>
   </div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-auth-wrap{display:flex;justify-content:center}.demo-auth-card{width:100%;max-width:320px;padding:2rem 1.5rem;border-radius:14px;background:#fff;box-shadow:0 4px 24px rgba(0,0,0,0.06);text-align:center}.demo-auth-inp{width:100%;padding:.55rem .75rem;border:1px solid #e5e7eb;border-radius:10px;font-size:.8rem;text-align:center;margin-bottom:.5rem;transition:border-color .2s}.demo-auth-inp:focus{border-color:#6D4AFF;outline:none}.demo-auth-btn{width:100%;padding:.55rem;background:#6D4AFF;color:#fff;border:none;border-radius:10px;font-weight:600;font-size:.8rem;cursor:pointer}.demo-auth-hint{font-size:.6rem;color:#9ca3af;margin-top:.4rem}</code></pre>
+    <pre><code>.demo-auth-wrap{display:flex;justify-content:center}.demo-auth-card{width:100%;max-width:360px;padding:2rem 1.5rem;border-radius:14px;background:#fff;box-shadow:0 4px 24px rgba(0,0,0,0.06);text-align:center}.demo-auth-inp{width:100%;padding:.6rem .85rem;border:1px solid #e5e7eb;border-radius:10px;font-size:.85rem;text-align:center;margin-bottom:.6rem;transition:border-color .2s}.demo-auth-inp:focus{border-color:#6D4AFF;outline:none}.demo-auth-btn{width:100%;padding:.6rem;background:#6D4AFF;color:#fff;border:none;border-radius:10px;font-weight:600;font-size:.85rem;cursor:pointer;transition:background .15s}.demo-auth-btn:hover{background:#5a3dc7}.demo-auth-hint{font-size:.68rem;color:#9ca3af;margin-top:.5rem}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>输入密码+回车/按钮提交；错误时红色抖动 shake 动画；正确时淡出 opacity:0 transition 0.4s 露出主内容</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-07">
   <div class="sc-header">
     <span class="sc-badge">comp-07</span>
@@ -550,9 +601,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-c3d-wrap">
   <div class="demo-c3d-track">
-    <div class="demo-c3d-card prev"><div class="demo-c3d-h">演示文字</div><div class="demo-c3d-n">9</div></div>
-    <div class="demo-c3d-card active"><div class="demo-c3d-h">演示文字</div><div class="demo-c3d-n">12</div><span class="demo-c3d-tag">演示文字</span></div>
-    <div class="demo-c3d-card next"><div class="demo-c3d-h">演示文字</div><div class="demo-c3d-n">15</div></div>
+    <div class="demo-c3d-card prev"><div class="demo-c3d-h">深圳 · 推广中</div><div class="demo-c3d-n">9</div></div>
+    <div class="demo-c3d-card active"><div class="demo-c3d-h">佛山 · 试点</div><div class="demo-c3d-n">12</div><span class="demo-c3d-tag">核心指标</span></div>
+    <div class="demo-c3d-card next"><div class="demo-c3d-h">广州 · 规划中</div><div class="demo-c3d-n">15</div></div>
   </div>
   <div class="demo-c3d-nav">
     <span class="demo-c3d-arr">‹</span>
@@ -564,13 +615,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-c3d-wrap{perspective:1000px;text-align:center}.demo-c3d-track{display:flex;align-items:center;justify-content:center;gap:.5rem;height:150px}.demo-c3d-card{width:48%;padding:.6rem;border-radius:10px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,0.05);text-align:center;transition:all .3s ease}.demo-c3d-card.active{border:1.5px solid rgba(109,74,255,0.2);transform:scale(1.04)}.demo-c3d-card.prev,.demo-c3d-card.next{transform:scale(.82);opacity:.35}.demo-c3d-h{font-size:.7rem;font-weight:700}.demo-c3d-n{font-size:1.4rem;font-weight:800;color:#6D4AFF}.demo-c3d-tag{padding:.12rem .4rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.55rem;border-radius:8px;font-weight:600}.demo-c3d-nav{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:.5rem}.demo-c3d-arr{font-size:1.2rem;color:#9ca3af;cursor:default;line-height:1}.demo-c3d-dot{width:5px;height:5px;border-radius:50%;background:#d1d5db}.demo-c3d-dot.active{background:#6D4AFF;width:16px;border-radius:3px}</code></pre>
+    <pre><code>.demo-c3d-wrap{perspective:1000px;text-align:center}.demo-c3d-track{display:flex;align-items:center;justify-content:center;gap:.6rem;height:170px}.demo-c3d-card{width:48%;padding:.7rem;border-radius:12px;background:#fff;box-shadow:0 4px 20px rgba(0,0,0,0.05);text-align:center;transition:all .3s ease}.demo-c3d-card.active{border:1.5px solid rgba(109,74,255,0.2);transform:scale(1.05)}.demo-c3d-card.prev,.demo-c3d-card.next{transform:scale(.8);opacity:.3}.demo-c3d-h{font-size:.75rem;font-weight:700;color:#1a1a2e}.demo-c3d-n{font-size:1.6rem;font-weight:800;color:#6D4AFF;line-height:1.2}.demo-c3d-tag{padding:.15rem .5rem;background:rgba(109,74,255,0.06);color:#6D4AFF;font-size:.62rem;border-radius:8px;font-weight:600}.demo-c3d-nav{display:flex;align-items:center;justify-content:center;gap:.6rem;margin-top:.6rem}.demo-c3d-arr{font-size:1.4rem;color:#9ca3af;line-height:1}.demo-c3d-dot{width:6px;height:6px;border-radius:50%;background:#d1d5db}.demo-c3d-dot.active{background:#6D4AFF;width:18px;border-radius:3px}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>箭头/圆点/滚轮切换；前后卡缩小半透明，当前卡居中高亮；圆点导航</span>
+    <span>箭头/圆点/滚轮切换；前后卡缩小半透明，当前卡居中高亮 scale(1.05)</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-13">
   <div class="sc-header">
     <span class="sc-badge">comp-13</span>
@@ -585,11 +639,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
-    <div class="sc-preview-body"><div style="position:relative;padding-bottom:3rem">
-  <span class="demo-tt-link" data-source-title="演示来源标题" data-source-url="https://demo.com" data-source-brand="演示品牌">演示文字演示文字</span>
+    <div class="sc-preview-body"><div style="position:relative;padding-bottom:3.5rem">
+  <span class="demo-tt-link">《全域数字化门店建设白皮书》2026</span>
   <div class="demo-tt-pop">
-    <div class="demo-tt-brand">演示品牌</div>
-    <div class="demo-tt-title">演示来源标题</div>
+    <div class="demo-tt-brand">来源：中国建材流通协会</div>
+    <div class="demo-tt-title">《建材家居行业数字化白皮书》</div>
     <a class="demo-tt-btn">🔗 打开来源</a>
   </div>
 </div></div>
@@ -597,13 +651,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-tt-link{font-size:.78rem;color:#6D4AFF;font-weight:600;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:default}.demo-tt-pop{position:absolute;top:100%;left:0;margin-top:4px;max-width:240px;padding:.6rem .75rem;border-radius:10px;background:#fff;box-shadow:0 8px 32px rgba(0,0,0,0.1);z-index:99}.demo-tt-brand{font-size:.58rem;color:#6D4AFF;font-weight:700;letter-spacing:.02em}.demo-tt-title{font-size:.68rem;font-weight:600;color:#1f2937;margin:.2rem 0}.demo-tt-btn{display:inline-flex;gap:.2rem;font-size:.6rem;font-weight:600;color:#6D4AFF;padding:.2rem .45rem;border-radius:6px;background:rgba(109,74,255,0.06);text-decoration:none}</code></pre>
+    <pre><code>.demo-tt-link{font-size:.82rem;color:#6D4AFF;font-weight:600;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}.demo-tt-pop{position:absolute;top:100%;left:0;margin-top:6px;max-width:260px;padding:.7rem .85rem;border-radius:12px;background:#fff;box-shadow:0 8px 36px rgba(0,0,0,0.1);z-index:99}.demo-tt-brand{font-size:.62rem;color:#6D4AFF;font-weight:700;letter-spacing:.02em}.demo-tt-title{font-size:.72rem;font-weight:600;color:#1f2937;margin:.25rem 0}.demo-tt-btn{display:inline-flex;gap:.25rem;font-size:.65rem;font-weight:600;color:#6D4AFF;padding:.25rem .55rem;border-radius:8px;background:rgba(109,74,255,0.06);text-decoration:none}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>hover 目标元素显示 tooltip；鼠标移入 tooltip 保持显示；移出 200ms 后隐藏；不追踪鼠标位置</span>
+    <span>hover 目标元素显示 tooltip；鼠标移入 tooltip 保持显示；移出 200ms 后隐藏；固定位置不追踪鼠标</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-14">
   <div class="sc-header">
     <span class="sc-badge">comp-14</span>
@@ -619,17 +676,17 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-modal-area">
-  <button class="demo-modal-btn" onclick="var m=document.getElementById('dm1');m.style.display=m.style.display=='flex'?'none':'flex'">演示文字演示</button>
-  <div class="demo-modal-bg" id="dm1" onclick="this.style.display='none'">
+  <button class="demo-modal-btn">查看系统截图</button>
+  <div class="demo-modal-bg" id="dm2" onclick="this.style.display='none'" style="display:flex;position:relative;inset:auto;z-index:1;background:rgba(0,0,0,0.1);padding:2rem;border-radius:12px">
     <div class="demo-modal-pn" onclick="event.stopPropagation()">
       <div class="demo-modal-top">
-        <span class="demo-modal-tag">演示</span>
-        <strong>演示文字演示</strong>
-        <p>演示文字演示文字</p>
+        <span class="demo-modal-tag">九牧</span>
+        <strong>智能门店管理系统</strong>
+        <p>基于数据驱动的全链路数字化升级，覆盖订单管理、库存同步、客户画像三大模块</p>
       </div>
-      <svg viewBox="0 0 300 150" width="100%" style="border-radius:8px;margin:.75rem 0"><rect fill="rgba(109,74,255,0.03)" width="300" height="150" rx="8"/><text x="150" y="80" text-anchor="middle" fill="#9ca3af" font-size="12">演示文字演示文字</text></svg>
-      <div class="demo-modal-src"><span>📎 来源: 演示文字</span><a style="font-size:.62rem;color:#6D4AFF">打开</a></div>
-      <div class="demo-modal-close"><button onclick="this.closest('.demo-modal-bg').style.display='none'">关闭</button></div>
+      <svg viewBox="0 0 340 160" width="100%" style="border-radius:8px;margin:.75rem 0"><rect fill="rgba(109,74,255,0.03)" width="340" height="160" rx="8"/><rect x="10" y="15" width="80" height="12" rx="3" fill="rgba(109,74,255,0.08)"/><rect x="10" y="35" width="140" height="8" rx="2" fill="rgba(0,0,0,0.04)"/><rect x="180" y="15" width="150" height="55" rx="4" fill="rgba(109,74,255,0.04)"/><rect x="10" y="60" width="320" height="70" rx="4" fill="rgba(0,0,0,0.03)"/><text x="170" y="140" text-anchor="middle" fill="#9ca3af" font-size="10">门店管理后台 · 预览示意图</text></svg>
+      <div class="demo-modal-src"><span>📎 来源: 九牧官网</span><a style="font-size:.65rem;color:#6D4AFF">打开</a></div>
+      <div class="demo-modal-close"><button onclick="this.closest('.demo-modal-bg').style.display='none'">✕ 关闭</button></div>
     </div>
   </div>
 </div></div>
@@ -637,13 +694,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-modal-area{position:relative}.demo-modal-btn{padding:.45rem 1rem;background:#6D4AFF;color:#fff;border:none;border-radius:8px;font-weight:600;font-size:.75rem;cursor:pointer}.demo-modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.35);backdrop-filter:blur(4px);z-index:100;align-items:center;justify-content:center}.demo-modal-pn{width:90%;max-width:460px;max-height:80vh;overflow-y:auto;background:#fff;border-radius:14px;padding:1.5rem;box-shadow:0 16px 48px rgba(0,0,0,0.12)}.demo-modal-tag{padding:.12rem .4rem;background:rgba(109,74,255,0.08);color:#6D4AFF;font-size:.58rem;border-radius:6px;font-weight:600}.demo-modal-top strong{display:block;font-size:.85rem;color:#1a1a2e;margin:5px 0}.demo-modal-top p{font-size:.68rem;color:#6b7280;margin:0}.demo-modal-src{display:flex;justify-content:space-between;align-items:center;padding:.5rem .7rem;background:rgba(109,74,255,0.04);border-radius:8px;font-size:.65rem;color:#6b7280;margin-bottom:.5rem}.demo-modal-close{text-align:right}.demo-modal-close button{padding:.3rem .9rem;border:1px solid rgba(0,0,0,0.1);border-radius:6px;background:#fff;font-size:.68rem;cursor:pointer}</code></pre>
+    <pre><code>.demo-modal-area{position:relative}.demo-modal-btn{padding:.5rem 1.2rem;background:#6D4AFF;color:#fff;border:none;border-radius:8px;font-weight:600;font-size:.8rem;cursor:pointer}.demo-modal-pn{width:90%;max-width:480px;max-height:80vh;overflow-y:auto;background:#fff;border-radius:14px;padding:1.5rem;box-shadow:0 16px 48px rgba(0,0,0,0.12)}.demo-modal-tag{padding:.15rem .5rem;background:rgba(109,74,255,0.08);color:#6D4AFF;font-size:.62rem;border-radius:6px;font-weight:600}.demo-modal-top strong{display:block;font-size:.9rem;color:#1a1a2e;margin:6px 0}.demo-modal-top p{font-size:.72rem;color:#6b7280;margin:0}.demo-modal-src{display:flex;justify-content:space-between;align-items:center;padding:.55rem .75rem;background:rgba(109,74,255,0.04);border-radius:8px;font-size:.68rem;color:#6b7280;margin-bottom:.6rem}.demo-modal-close{text-align:right;margin-top:.5rem}.demo-modal-close button{padding:.35rem 1rem;border:1px solid rgba(0,0,0,0.1);border-radius:6px;background:#fff;font-size:.7rem;cursor:pointer}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>点击按钮 openUIModal(data) → 遮罩+面板弹出；遮罩/关闭按钮关闭；来源链接新 tab 打开</span>
+    <span>点击按钮弹窗展示；遮罩/关闭按钮关闭；来源链接可点击跳转</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-23">
   <div class="sc-header">
     <span class="sc-badge">comp-23</span>
@@ -653,30 +713,33 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">横向月份标签滚轮。flex 排列，overflow-x:auto(隐藏滚动条 scrollbar-width:none / ::-webkit-scrollbar display:none)。每项圆角 pill(border-radius:16px)。选中项紫色实底(#6D4AFF)+白字+border-color紫色。其他灰色边框(#e5e7eb)+灰色文字(#6b7280)。hover 非选中项 border-color 变紫+文字变紫。点击联动地图/数据更新。transition all 0.2s。white-space:nowrap 防止换行。键盘左右箭头可选切换。</div>
+    <div class="sc-prompt-text">横向月份标签滚轮。flex 排列，overflow-x:auto(隐藏滚动条)。每项圆角 pill(border-radius:16px)。选中项紫色实底(#6D4AFF)+白字。其他灰色边框+灰色文字。hover 非选中项 border-color 变紫+文字变紫。点击联动数据更新。transition all 0.2s。white-space:nowrap 防止换行。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-mscroll">
-  <span class="demo-mchip">演示文字</span>
-  <span class="demo-mchip">演示文字</span>
-  <span class="demo-mchip active">演示文字</span>
-  <span class="demo-mchip">演示文字</span>
-  <span class="demo-mchip">演示文字</span>
-  <span class="demo-mchip">演示文字</span>
+  <span class="demo-mchip">7月</span>
+  <span class="demo-mchip">8月</span>
+  <span class="demo-mchip active">9月</span>
+  <span class="demo-mchip">10月</span>
+  <span class="demo-mchip">11月</span>
+  <span class="demo-mchip">12月</span>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-mscroll{display:flex;gap:.4rem;overflow-x:auto;padding:.3rem 0}.demo-mscroll::-webkit-scrollbar{display:none}.demo-mchip{padding:.25rem .7rem;border-radius:16px;font-size:.68rem;font-weight:600;cursor:default;border:1px solid #e5e7eb;color:#6b7280;white-space:nowrap;transition:all .2s}.demo-mchip.active{background:#6D4AFF;color:#fff;border-color:#6D4AFF}.demo-mchip:not(.active):hover{border-color:rgba(109,74,255,0.4);color:#6D4AFF}</code></pre>
+    <pre><code>.demo-mscroll{display:flex;gap:.45rem;overflow-x:auto;padding:.3rem 0}.demo-mscroll::-webkit-scrollbar{display:none}.demo-mchip{padding:.3rem .85rem;border-radius:18px;font-size:.72rem;font-weight:600;cursor:default;border:1px solid #e5e7eb;color:#6b7280;white-space:nowrap;transition:all .2s}.demo-mchip.active{background:#6D4AFF;color:#fff;border-color:#6D4AFF}.demo-mchip:not(.active):hover{border-color:rgba(109,74,255,0.4);color:#6D4AFF}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>点击切换月份 + 联动数据更新；横向滚动；选中项紫色实底高亮</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-11">
   <div class="sc-header">
     <span class="sc-badge">comp-11</span>
@@ -693,35 +756,38 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-brand-grid">
   <div class="demo-brand-card">
-    <svg width="40" height="40" viewBox="0 0 40 40"><rect fill="rgba(109,74,255,0.1)" width="40" height="40" rx="10"/><text x="20" y="27" text-anchor="middle" font-size="16" fill="#6D4AFF" font-weight="700">A</text></svg>
-    <div class="demo-b-name">演示文字</div>
-    <div class="demo-b-desc">演示文字演示文字</div>
-    <span class="demo-b-tag">演示文字</span>
+    <svg width="44" height="44" viewBox="0 0 44 44"><rect fill="rgba(109,74,255,0.1)" width="44" height="44" rx="12"/><text x="22" y="29" text-anchor="middle" font-size="18" fill="#6D4AFF" font-weight="700">T</text></svg>
+    <div class="demo-b-name">TOTO</div>
+    <div class="demo-b-desc">日系高端卫浴品牌，智能马桶领导地位</div>
+    <span class="demo-b-tag">行业标杆</span>
   </div>
   <div class="demo-brand-card">
-    <svg width="40" height="40" viewBox="0 0 40 40"><rect fill="rgba(109,74,255,0.1)" width="40" height="40" rx="10"/><text x="20" y="27" text-anchor="middle" font-size="16" fill="#6D4AFF" font-weight="700">B</text></svg>
-    <div class="demo-b-name">演示文字</div>
-    <div class="demo-b-desc">演示文字演示文字</div>
-    <span class="demo-b-tag">演示文字</span>
+    <svg width="44" height="44" viewBox="0 0 44 44"><rect fill="rgba(109,74,255,0.1)" width="44" height="44" rx="12"/><text x="22" y="29" text-anchor="middle" font-size="18" fill="#6D4AFF" font-weight="700">科</text></svg>
+    <div class="demo-b-name">科勒</div>
+    <div class="demo-b-desc">美系高端品牌，全品类产品线覆盖</div>
+    <span class="demo-b-tag">品类王者</span>
   </div>
   <div class="demo-brand-card">
-    <svg width="40" height="40" viewBox="0 0 40 40"><rect fill="rgba(109,74,255,0.1)" width="40" height="40" rx="10"/><text x="20" y="27" text-anchor="middle" font-size="16" fill="#6D4AFF" font-weight="700">C</text></svg>
-    <div class="demo-b-name">演示文字</div>
-    <div class="demo-b-desc">演示文字演示文字</div>
-    <span class="demo-b-tag">演示文字</span>
+    <svg width="44" height="44" viewBox="0 0 44 44"><rect fill="rgba(109,74,255,0.1)" width="44" height="44" rx="12"/><text x="22" y="29" text-anchor="middle" font-size="18" fill="#6D4AFF" font-weight="700">九</text></svg>
+    <div class="demo-b-name">九牧</div>
+    <div class="demo-b-desc">国产龙头品牌，门店数量最多</div>
+    <span class="demo-b-tag">渠道王者</span>
   </div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}.demo-brand-card{padding:1rem;border-radius:11px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s,box-shadow .2s}.demo-brand-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,0.07);border-color:rgba(109,74,255,0.15)}.demo-b-name{font-size:.75rem;font-weight:700;color:#1a1a2e;margin:.35rem 0 .15rem}.demo-b-desc{font-size:.62rem;color:#6b7280;margin-bottom:.25rem}.demo-b-tag{padding:.12rem .35rem;border-radius:8px;font-size:.58rem;font-weight:600;background:rgba(109,74,255,0.06);color:#6D4AFF}</code></pre>
+    <pre><code>.demo-brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.demo-brand-card{padding:1.1rem;border-radius:12px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s,box-shadow .2s}.demo-brand-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.07);border-color:rgba(109,74,255,0.15)}.demo-b-name{font-size:.8rem;font-weight:700;color:#1a1a2e;margin:.4rem 0 .2rem}.demo-b-desc{font-size:.68rem;color:#6b7280;margin-bottom:.3rem}.demo-b-tag{padding:.15rem .45rem;border-radius:8px;font-size:.62rem;font-weight:600;background:rgba(109,74,255,0.06);color:#6D4AFF}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 上浮 translateY(-3px)+阴影+border变紫；IntersectionObserver 逐卡渐显(stagger 0.1s)</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-15">
   <div class="sc-header">
     <span class="sc-badge">comp-15</span>
@@ -731,29 +797,32 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">横向滚动对比矩阵表(table)。首列 sticky 固定 left:0 维度名称(加粗深色文字)。表头行品牌名+可选 Logo(content:sticky top:0)。行按维度分组。单元格支持彩色图标(✅❌⭐)、数字、短文本、参考标记(data-source-title 触发 tooltip)。奇偶行交替浅灰(tr:nth-child(even) background)。hover 整行浅紫高亮(rgba(109,74,255,0.03))。列等宽 min-width 120px，padding 0.6rem 1rem。底部可选汇总行。响应式横向滚动。</div>
+    <div class="sc-prompt-text">横向滚动对比矩阵表(table)。首列 sticky 固定 left:0 维度名称(加粗深色文字)。表头行品牌名+可选 Logo。行按维度分组。单元格支持彩色图标(✅❌⭐)、数字、短文本、参考标记(data-source-title 触发 tooltip)。奇偶行交替浅灰。hover 整行浅紫高亮。列等宽。底部可选汇总行。响应式横向滚动。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><table class="demo-comp-tbl">
-  <tr><th></th><th>演示文字A</th><th>演示文字B</th><th>演示文字C</th></tr>
-  <tr><td class="demo-ct-label">演示文字维度1</td><td>✅</td><td>✅</td><td>❌</td></tr>
-  <tr><td class="demo-ct-label">演示文字维度2</td><td>85</td><td>62</td><td>90</td></tr>
-  <tr><td class="demo-ct-label">演示文字维度3</td><td>演示文字</td><td>演示文字</td><td>演示文字</td></tr>
-  <tr><td class="demo-ct-label">演示文字维度4</td><td>⭐⭐⭐</td><td>⭐⭐</td><td>⭐</td></tr>
+  <tr><th></th><th>TOTO</th><th>科勒</th><th>九牧</th><th>恒洁</th></tr>
+  <tr><td class="demo-ct-label">渠道覆盖</td><td>85 城</td><td>72 城</td><td>120 城</td><td>95 城</td></tr>
+  <tr><td class="demo-ct-label">智能产品线</td><td>✅ 成熟</td><td>✅ 成熟</td><td>🔶 发展中</td><td>🔶 追赶中</td></tr>
+  <tr><td class="demo-ct-label">数字化水平</td><td>⭐⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐⭐</td><td>⭐⭐</td></tr>
+  <tr><td class="demo-ct-label">门店管理系统</td><td>定制化</td><td>SAP</td><td>自研</td><td>第三方</td></tr>
 </table></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-comp-tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.68rem;overflow-x:auto;display:block}.demo-comp-tbl th{padding:.4rem .6rem;background:#fafafe;font-weight:700;color:#4b5563;border-bottom:1px solid rgba(0,0,0,0.06);text-align:center;position:sticky;top:0;font-size:.68rem}.demo-comp-tbl td{padding:.35rem .6rem;color:#4b5563;text-align:center;border-bottom:1px solid rgba(0,0,0,0.04)}.demo-comp-tbl tr:nth-child(even) td{background:rgba(0,0,0,0.01)}.demo-comp-tbl tr:hover td{background:rgba(109,74,255,0.03)}.demo-ct-label{font-weight:600;text-align:left!important;color:#1a1a2e!important}</code></pre>
+    <pre><code>.demo-comp-tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.72rem;overflow-x:auto;display:block}.demo-comp-tbl th{padding:.45rem .65rem;background:#fafafe;font-weight:700;color:#4b5563;border-bottom:1px solid rgba(0,0,0,0.06);text-align:center;position:sticky;top:0;font-size:.72rem}.demo-comp-tbl td{padding:.4rem .65rem;color:#4b5563;text-align:center;border-bottom:1px solid rgba(0,0,0,0.04)}.demo-comp-tbl tr:nth-child(even) td{background:rgba(0,0,0,0.01)}.demo-comp-tbl tr:hover td{background:rgba(109,74,255,0.03)}.demo-ct-label{font-weight:600;text-align:left!important;color:#1a1a2e!important;min-width:100px}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 行高亮；首列 sticky 固定；横向滚动；data-source-title 触发 tooltip</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-19">
   <div class="sc-header">
     <span class="sc-badge">comp-19</span>
@@ -763,28 +832,31 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">2×2 四象限客群分类矩阵(Grid 2 列)。每象限白色卡片含：客群名(加粗)、描述(灰色小字)、特征列表(圆点前缀)。顶部横向维度标签(X轴)、左侧纵向维度标签(Y轴)。四象限配色区分：左上紫色 #6D4AFF、右上蓝色 #3b82f6、左下绿色 #10b981、右下橙色 #f59e0b。每格对应 4px 彩色左边框 + 对应颜色 6% 透明度背景。hover 放大 scale(1.02) + 阴影增强。</div>
+    <div class="sc-prompt-text">2×2 四象限客群分类矩阵(Grid 2 列)。每象限白色卡片含：客群名(加粗)、描述(灰色小字)、特征列表(圆点前缀)。四象限配色区分：左上紫色 #6D4AFF、右上蓝色 #3b82f6、左下绿色 #10b981、右下橙色 #f59e0b。每格对应 4px 彩色左边框 + 对应颜色 6% 透明度背景。hover 放大 scale(1.02) + 阴影增强。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-quad-grid">
-  <div class="demo-qcell purple"><strong>演示文字 A</strong><p>演示文字演示文字</p></div>
-  <div class="demo-qcell blue"><strong>演示文字 B</strong><p>演示文字演示文字</p></div>
-  <div class="demo-qcell green"><strong>演示文字 C</strong><p>演示文字演示文字</p></div>
-  <div class="demo-qcell orange"><strong>演示文字 D</strong><p>演示文字演示文字</p></div>
+  <div class="demo-qcell purple"><strong>🔮 高价值忠诚客</strong><p>高消费频次+高客单价，品牌粘性最强</p></div>
+  <div class="demo-qcell blue"><strong>💎 高潜力新客</strong><p>低消费频次+高客单价，需要激活培育</p></div>
+  <div class="demo-qcell green"><strong>🌱 基础存量客</strong><p>高频低客单价，价格敏感型群体</p></div>
+  <div class="demo-qcell orange"><strong>⚠️ 流失风险客</strong><p>低频低客单价，需要挽回策略</p></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-quad-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.demo-qcell{padding:.8rem;border-radius:10px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s}.demo-qcell:hover{transform:scale(1.02)}.demo-qcell strong{font-size:.72rem;color:#1a1a2e;display:block;margin-bottom:.15rem}.demo-qcell p{font-size:.6rem;color:#6b7280;margin:0}.demo-qcell.purple{border-left:4px solid #6D4AFF;background:rgba(109,74,255,0.02)}.demo-qcell.blue{border-left:4px solid #3b82f6;background:rgba(59,130,246,0.02)}.demo-qcell.green{border-left:4px solid #10b981;background:rgba(16,185,129,0.02)}.demo-qcell.orange{border-left:4px solid #f59e0b;background:rgba(245,158,11,0.02)}</code></pre>
+    <pre><code>.demo-quad-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.demo-qcell{padding:.9rem;border-radius:12px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s}.demo-qcell:hover{transform:scale(1.02)}.demo-qcell strong{font-size:.78rem;color:#1a1a2e;display:block;margin-bottom:.2rem}.demo-qcell p{font-size:.65rem;color:#6b7280;margin:0}.demo-qcell.purple{border-left:4px solid #6D4AFF;background:rgba(109,74,255,0.02)}.demo-qcell.blue{border-left:4px solid #3b82f6;background:rgba(59,130,246,0.02)}.demo-qcell.green{border-left:4px solid #10b981;background:rgba(16,185,129,0.02)}.demo-qcell.orange{border-left:4px solid #f59e0b;background:rgba(245,158,11,0.02)}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 放大 scale(1.02)；可选点击展开详情弹窗</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-20">
   <div class="sc-header">
     <span class="sc-badge">comp-20</span>
@@ -794,28 +866,32 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">三列表格(执行项/责任方/优先级)。首列执行项名+可选图标。第二列渠道标签组(圆角 pill，不同颜色区分渠道类型)。第三列优先级徽章：P0 红色 #ef4444 + 脉冲动画(at)keyframes pulse opacity 1↔0.6 2s infinite)、P1 橙色 #f97316、P2 蓝色 #3b82f6。偶数行浅灰底。移动端卡片堆叠。表格 th 底部边框分隔。hover 行高亮。</div>
+    <div class="sc-prompt-text">三列表格(执行项/责任方/优先级)。首列执行项名。第二列渠道标签组(圆角 pill，不同颜色区分渠道类型)。第三列优先级徽章：P0 红色 #ef4444 + 脉冲动画(@keyframes pulse opacity 1↔0.6 2s infinite)、P1 橙色 #f97316、P2 蓝色 #3b82f6。偶数行浅灰底。移动端卡片堆叠。hover 行高亮。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><table class="demo-exec-tbl">
-  <tr><th>演示文字</th><th>演示文字</th><th>演示文字</th></tr>
-  <tr><td>演示文字演示</td><td><span class="demo-ex-t">A</span><span class="demo-ex-t">B</span></td><td><span class="demo-ex-p P0">P0</span></td></tr>
-  <tr><td>演示文字演示</td><td><span class="demo-ex-t">C</span></td><td><span class="demo-ex-p P1">P1</span></td></tr>
-  <tr><td>演示文字演示</td><td><span class="demo-ex-t">D</span><span class="demo-ex-t">E</span></td><td><span class="demo-ex-p P2">P2</span></td></tr>
+  <tr><th>执行项</th><th>责任渠道</th><th>优先级</th></tr>
+  <tr><td>门店数字化改造</td><td><span class="demo-ex-t">直营</span><span class="demo-ex-t">加盟</span></td><td><span class="demo-ex-p P0">P0</span></td></tr>
+  <tr><td>客户数据平台搭建</td><td><span class="demo-ex-t">IT</span></td><td><span class="demo-ex-p P1">P1</span></td></tr>
+  <tr><td>店员培训体系搭建</td><td><span class="demo-ex-t">HR</span><span class="demo-ex-t">运营</span></td><td><span class="demo-ex-p P2">P2</span></td></tr>
+  <tr><td>全域营销物料铺排</td><td><span class="demo-ex-t">市场</span></td><td><span class="demo-ex-p P0">P0</span></td></tr>
 </table></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-exec-tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.68rem}.demo-exec-tbl th{padding:.35rem .5rem;font-weight:700;color:#9ca3af;text-align:left;border-bottom:1px solid rgba(0,0,0,0.06);font-size:.65rem}.demo-exec-tbl td{padding:.4rem .5rem;border-bottom:1px solid rgba(0,0,0,0.04);color:#4b5563}.demo-exec-tbl tr:nth-child(even) td{background:rgba(0,0,0,0.01)}.demo-ex-t{display:inline-block;padding:.1rem .35rem;margin:0 .1rem;border-radius:6px;font-size:.58rem;font-weight:600;background:rgba(109,74,255,0.06);color:#6D4AFF}.demo-ex-p{padding:.1rem .4rem;border-radius:6px;font-size:.58rem;font-weight:700}.demo-ex-p.P0{background:rgba(239,68,68,0.1);color:#ef4444;animation:pulse2 2s infinite}@keyframes pulse2{0%,100%{opacity:1}50%{opacity:.55}}.demo-ex-p.P1{background:rgba(249,115,22,0.1);color:#f97316}.demo-ex-p.P2{background:rgba(59,130,246,0.1);color:#3b82f6}</code></pre>
+    <pre><code>.demo-exec-tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:.72rem}.demo-exec-tbl th{padding:.4rem .55rem;font-weight:700;color:#9ca3af;text-align:left;border-bottom:1px solid rgba(0,0,0,0.06);font-size:.7rem}.demo-exec-tbl td{padding:.45rem .55rem;border-bottom:1px solid rgba(0,0,0,0.04);color:#4b5563}.demo-exec-tbl tr:nth-child(even) td{background:rgba(0,0,0,0.01)}.demo-ex-t{display:inline-block;padding:.12rem .4rem;margin:0 .15rem 0 0;border-radius:8px;font-size:.62rem;font-weight:600;background:rgba(109,74,255,0.06);color:#6D4AFF}.demo-ex-p{padding:.12rem .45rem;border-radius:8px;font-size:.62rem;font-weight:700}.demo-ex-p.P0{background:rgba(239,68,68,0.1);color:#ef4444;animation:pulse2 2s infinite}@keyframes pulse2{0%,100%{opacity:1}50%{opacity:.5}}.demo-ex-p.P1{background:rgba(249,115,22,0.1);color:#f97316}.demo-ex-p.P2{background:rgba(59,130,246,0.1);color:#3b82f6}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 行高亮；P0 优先级红色脉冲动画 2s；渠道标签 hover 高亮</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-21">
   <div class="sc-header">
     <span class="sc-badge">comp-21</span>
@@ -825,27 +901,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">三列等宽阶段卡片(Grid repeat(3,1fr)，移动端单列)。每卡含：阶段编号(大号渐变数字 3rem font-weight 900，background:linear-gradient(135deg,#6D4AFF,rgba(109,74,255,0.3)) + -webkit-background-clip:text + -webkit-text-fill-color:transparent)、标题(加粗)、关键节点列表(紫色圆点前缀 each)、底部装饰色条(position:absolute bottom:0 4px 渐变 #6D4AFF→透明)。hover 上浮 translateY(-4px)+阴影 box-shadow:0 16px 40px rgba(0,0,0,0.08)+底部色条展宽。stagger reveal 逐卡渐显。overflow:hidden 隐藏色条超出。</div>
+    <div class="sc-prompt-text">三列等宽阶段卡片(Grid repeat(3,1fr)，移动端单列)。每卡含：阶段编号(大号渐变数字 3rem font-weight 900，background:linear-gradient(135deg,#6D4AFF,rgba(109,74,255,0.3)) + -webkit-background-clip:text)、标题(加粗)、关键节点列表、底部装饰色条。hover 上浮 translateY(-4px)+阴影+底部色条展宽。stagger reveal 逐卡渐显。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-phases">
-  <div class="demo-ph-card"><div class="demo-ph-num">01</div><strong>演示文字演示</strong><p>演示文字演示文字</p><div class="demo-ph-bar"></div></div>
-  <div class="demo-ph-card"><div class="demo-ph-num">02</div><strong>演示文字演示</strong><p>演示文字演示文字</p><div class="demo-ph-bar"></div></div>
-  <div class="demo-ph-card"><div class="demo-ph-num">03</div><strong>演示文字演示</strong><p>演示文字演示文字</p><div class="demo-ph-bar"></div></div>
+  <div class="demo-ph-card"><div class="demo-ph-num">01</div><strong>种子培育期</strong><p>MBO目标拆解、竞品深度调研、基线数据采集</p><div class="demo-ph-bar"></div></div>
+  <div class="demo-ph-card"><div class="demo-ph-num">02</div><strong>规模复制期</strong><p>佛山试点验证成功后，批量推广至20城</p><div class="demo-ph-bar"></div></div>
+  <div class="demo-ph-card"><div class="demo-ph-num">03</div><strong>生态共建期</strong><p>供应链数据打通，AI驱动智能运营决策</p><div class="demo-ph-bar"></div></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-phases{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}.demo-ph-card{position:relative;padding:.8rem;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,0.05);overflow:hidden;transition:transform .2s,box-shadow .2s}.demo-ph-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.06)}.demo-ph-num{font-size:2rem;font-weight:900;background:linear-gradient(135deg,#6D4AFF,rgba(109,74,255,0.25));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}.demo-ph-card strong{display:block;font-size:.72rem;color:#1a1a2e;margin:.15rem 0 .2rem}.demo-ph-card p{font-size:.6rem;color:#6b7280;margin:0}.demo-ph-bar{position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#6D4AFF,rgba(109,74,255,0.15))}</code></pre>
+    <pre><code>.demo-phases{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.demo-ph-card{position:relative;padding:.9rem;background:#fff;border-radius:12px;border:1px solid rgba(0,0,0,0.05);overflow:hidden;transition:transform .2s,box-shadow .2s}.demo-ph-card:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(0,0,0,0.06)}.demo-ph-num{font-size:2.2rem;font-weight:900;background:linear-gradient(135deg,#6D4AFF,rgba(109,74,255,0.25));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1}.demo-ph-card strong{display:block;font-size:.78rem;color:#1a1a2e;margin:.2rem 0 .25rem}.demo-ph-card p{font-size:.65rem;color:#6b7280;margin:0}.demo-ph-bar{position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#6D4AFF,rgba(109,74,255,0.15))}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 上浮 translateY(-3px)+阴影+底部色条展宽；stagger reveal 逐卡渐显</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-22">
   <div class="sc-header">
     <span class="sc-badge">comp-22</span>
@@ -855,29 +934,32 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">纵向排行榜列表。前三名特殊高亮：金牌(金牌 emoji)浅黄底 rgba(234,179,8,0.06)、银牌浅灰底 rgba(148,163,184,0.06)、铜牌浅橙底 rgba(251,146,60,0.06)。城市名加粗 0.8rem、门店数量紫色大号加粗 #6D4AFF。趋势箭头(▲绿色/▼红色)。flex 排列，每行圆角 10px，padding 0.6rem。max-width 360px。hover 整行变浅紫底。动态排序渲染。</div>
+    <div class="sc-prompt-text">纵向排行榜列表。前三名特殊高亮：金牌浅黄底 rgba(234,179,8,0.06)、银牌浅灰底 rgba(148,163,184,0.06)、铜牌浅橙底 rgba(251,146,60,0.06)。城市名加粗 0.8rem、门店数量紫色大号加粗 #6D4AFF。flex 排列，每行圆角 10px。hover 整行变浅紫底。动态排序渲染。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-rank-list">
-  <div class="demo-rl-i gold"><span class="demo-rl-icon">🥇</span><span class="demo-rl-name">演示文字演示 A</span><span class="demo-rl-cnt">128</span></div>
-  <div class="demo-rl-i silver"><span class="demo-rl-icon">🥈</span><span class="demo-rl-name">演示文字演示 B</span><span class="demo-rl-cnt">96</span></div>
-  <div class="demo-rl-i bronze"><span class="demo-rl-icon">🥉</span><span class="demo-rl-name">演示文字演示 C</span><span class="demo-rl-cnt">82</span></div>
-  <div class="demo-rl-i"><span class="demo-rl-rnk">4</span><span class="demo-rl-name">演示文字演示 D</span><span class="demo-rl-cnt">65</span></div>
-  <div class="demo-rl-i"><span class="demo-rl-rnk">5</span><span class="demo-rl-name">演示文字演示 E</span><span class="demo-rl-cnt">51</span></div>
+  <div class="demo-rl-i gold"><span class="demo-rl-icon">🥇</span><span class="demo-rl-name">佛山 · 试点</span><span class="demo-rl-cnt">128</span></div>
+  <div class="demo-rl-i silver"><span class="demo-rl-icon">🥈</span><span class="demo-rl-name">广州 · 推广中</span><span class="demo-rl-cnt">96</span></div>
+  <div class="demo-rl-i bronze"><span class="demo-rl-icon">🥉</span><span class="demo-rl-name">深圳 · 推广中</span><span class="demo-rl-cnt">82</span></div>
+  <div class="demo-rl-i"><span class="demo-rl-rnk">4</span><span class="demo-rl-name">杭州 · 规划中</span><span class="demo-rl-cnt">65</span></div>
+  <div class="demo-rl-i"><span class="demo-rl-rnk">5</span><span class="demo-rl-name">成都 · 规划中</span><span class="demo-rl-cnt">51</span></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-rank-list{max-width:300px}.demo-rl-i{display:flex;align-items:center;gap:.5rem;padding:.35rem .5rem;border-radius:8px;margin-bottom:.15rem;transition:background .15s}.demo-rl-i:hover{background:rgba(109,74,255,0.03)}.demo-rl-i.gold{background:rgba(234,179,8,0.06)}.demo-rl-i.silver{background:rgba(148,163,184,0.06)}.demo-rl-i.bronze{background:rgba(251,146,60,0.06)}.demo-rl-icon{font-size:.85rem}.demo-rl-rnk{width:18px;text-align:center;font-weight:700;font-size:.65rem;color:#9ca3af}.demo-rl-name{flex:1;font-size:.7rem;font-weight:600;color:#1a1a2e}.demo-rl-cnt{font-size:.72rem;font-weight:700;color:#6D4AFF}</code></pre>
+    <pre><code>.demo-rank-list{max-width:320px}.demo-rl-i{display:flex;align-items:center;gap:.55rem;padding:.4rem .6rem;border-radius:10px;margin-bottom:.18rem;transition:background .15s}.demo-rl-i:hover{background:rgba(109,74,255,0.03)}.demo-rl-i.gold{background:rgba(234,179,8,0.06)}.demo-rl-i.silver{background:rgba(148,163,184,0.06)}.demo-rl-i.bronze{background:rgba(251,146,60,0.06)}.demo-rl-icon{font-size:.9rem}.demo-rl-rnk{width:20px;text-align:center;font-weight:700;font-size:.7rem;color:#9ca3af}.demo-rl-name{flex:1;font-size:.75rem;font-weight:600;color:#1a1a2e}.demo-rl-cnt{font-size:.8rem;font-weight:700;color:#6D4AFF}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
     <span>hover 行高亮；金银铜特殊背景色；动态排序渲染</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-24">
   <div class="sc-header">
     <span class="sc-badge">comp-24</span>
@@ -887,28 +969,31 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">四张策略集群卡片(Grid 2×2，移动端单列)。每卡对应一个客群(A/B/C/D)，含：客群名(加粗)、特征描述(灰色小字)、3 项核心策略(编号圆圈 + 描述文字 flex row)、预期指标(进度条 Metric Bar)。左侧 4px 彩色竖条区分(紫 #6D4AFF / 蓝 #3b82f6 / 绿 #10b981 / 橙 #f59e0b)。hover 放大 scale(1.02)+阴影 box-shadow:0 12px 36px rgba(0,0,0,0.07)。编号圆圈 22×22 紫色背景白色数字。transition transform 0.2s。</div>
+    <div class="sc-prompt-text">四张策略集群卡片(Grid 2×2，移动端单列)。每卡对应一个客群，含：客群名(加粗)、特征描述、3 项核心策略(编号圆圈 + 描述文字)、预期指标。左侧 4px 彩色竖条区分(紫/蓝/绿/橙)。hover 放大 scale(1.02)+阴影。编号圆圈 22×22 彩色背景白色数字。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-sg-grid">
-  <div class="demo-sg-card sg-purple"><strong>演示文字 A</strong><div class="demo-sg-step"><span class="demo-sg-num">1</span><span>演示文字演示文字</span></div><div class="demo-sg-step"><span class="demo-sg-num">2</span><span>演示文字演示文字</span></div></div>
-  <div class="demo-sg-card sg-blue"><strong>演示文字 B</strong><div class="demo-sg-step"><span class="demo-sg-num blue">1</span><span>演示文字演示文字</span></div><div class="demo-sg-step"><span class="demo-sg-num blue">2</span><span>演示文字演示文字</span></div></div>
-  <div class="demo-sg-card sg-green"><strong>演示文字 C</strong><div class="demo-sg-step"><span class="demo-sg-num green">1</span><span>演示文字演示文字</span></div></div>
-  <div class="demo-sg-card sg-orange"><strong>演示文字 D</strong><div class="demo-sg-step"><span class="demo-sg-num orange">1</span><span>演示文字演示文字</span></div></div>
+  <div class="demo-sg-card sg-purple"><strong>🔮 高价值忠诚客</strong><div class="demo-sg-step"><span class="demo-sg-num">1</span><span>专属VIP服务通道</span></div><div class="demo-sg-step"><span class="demo-sg-num">2</span><span>高端新品优先体验</span></div></div>
+  <div class="demo-sg-card sg-blue"><strong>💎 高潜力新客</strong><div class="demo-sg-step"><span class="demo-sg-num blue">1</span><span>首单优惠+推荐裂变</span></div><div class="demo-sg-step"><span class="demo-sg-num blue">2</span><span>智能导购引导转化</span></div></div>
+  <div class="demo-sg-card sg-green"><strong>🌱 基础存量客</strong><div class="demo-sg-step"><span class="demo-sg-num green">1</span><span>定期优惠券推送</span></div></div>
+  <div class="demo-sg-card sg-orange"><strong>⚠️ 流失风险客</strong><div class="demo-sg-step"><span class="demo-sg-num orange">1</span><span>大促唤醒+专属折扣</span></div></div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-sg-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.demo-sg-card{padding:.8rem;border-radius:10px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s}.demo-sg-card:hover{transform:scale(1.02);box-shadow:0 10px 28px rgba(0,0,0,0.06)}.demo-sg-card strong{font-size:.72rem;color:#1a1a2e;display:block;margin-bottom:.3rem}.demo-sg-step{display:flex;align-items:flex-start;gap:.3rem;font-size:.62rem;color:#6b7280;margin:.15rem 0}.demo-sg-num{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:700;color:#fff;background:#6D4AFF;flex-shrink:0}.demo-sg-num.blue{background:#3b82f6}.demo-sg-num.green{background:#10b981}.demo-sg-num.orange{background:#f59e0b}.sg-purple{border-left:4px solid #6D4AFF}.sg-blue{border-left:4px solid #3b82f6}.sg-green{border-left:4px solid #10b981}.sg-orange{border-left:4px solid #f59e0b}</code></pre>
+    <pre><code>.demo-sg-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.demo-sg-card{padding:.9rem;border-radius:12px;background:#fff;border:1px solid rgba(0,0,0,0.05);transition:transform .2s}.demo-sg-card:hover{transform:scale(1.02);box-shadow:0 12px 36px rgba(0,0,0,0.06)}.demo-sg-card strong{font-size:.78rem;color:#1a1a2e;display:block;margin-bottom:.35rem}.demo-sg-step{display:flex;align-items:flex-start;gap:.35rem;font-size:.68rem;color:#6b7280;margin:.2rem 0}.demo-sg-num{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;color:#fff;background:#6D4AFF;flex-shrink:0}.demo-sg-num.blue{background:#3b82f6}.demo-sg-num.green{background:#10b981}.demo-sg-num.orange{background:#f59e0b}.sg-purple{border-left:4px solid #6D4AFF}.sg-blue{border-left:4px solid #3b82f6}.sg-green{border-left:4px solid #10b981}.sg-orange{border-left:4px solid #f59e0b}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>hover 放大 scale(1.02)+阴影；4 色左边框区分；编号圆圈区分客群</span>
+    <span>hover 放大 scale(1.02)+阴影；4 色左边框区分客群类型</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section><section class="sc-section" id="comp-16">
   <div class="sc-header">
     <span class="sc-badge">comp-16</span>
@@ -918,48 +1003,51 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Micr
 
   <div class="sc-block sc-prompt">
     <div class="sc-block-label">🤖 AI 提示词</div>
-    <div class="sc-prompt-text">IntersectionObserver 驱动的滚动渐显系统。添加 .reveal 类即可启用。初始 opacity:0 + translateY(24px)。进入视口(threshold 0.15)时添加 .visible 类，触发 transition 0.7s cubic-bezier(0.16,1,0.3,1) 渐显到 opacity:1 + translateY(0)。2.5s 安全兜底 setTimeout 强制对所有 .reveal 元素添加 .force-visible(绕过网络/CDN 加载失败导致 reveal 永远不可见)。所有 JS 包裹 try/catch 防止阻塞。支持 noscript 标签回退(opacity:1!important)。</div>
+    <div class="sc-prompt-text">IntersectionObserver 驱动的滚动渐显系统。添加 .reveal 类即可启用。初始 opacity:0 + translateY(24px)。进入视口(threshold 0.15)时添加 .visible 类，触发 transition 0.7s cubic-bezier(0.16,1,0.3,1) 渐显到 opacity:1 + translateY(0)。2.5s 安全兜底 setTimeout 强制对所有 .reveal 元素添加 .force-visible。所有 JS 包裹 try/catch 防止阻塞。支持 noscript 标签回退。</div>
   </div>
 
   <div class="sc-block sc-preview">
     <div class="sc-block-label">📦 效果预览</div>
     <div class="sc-preview-body"><div class="demo-reveal-stack">
-  <div class="demo-rv-card">演示文字演示文字</div>
-  <div class="demo-rv-card">演示文字演示文字</div>
-  <div class="demo-rv-card">演示文字演示文字</div>
+  <div class="demo-rv-card">📊 卡片一：门店覆盖率 88% — 数据采集完成</div>
+  <div class="demo-rv-card">📈 卡片二：客户满意度 92% — NPS 调研结果</div>
+  <div class="demo-rv-card">🎯 卡片三：培训完成率 73% — 店员考核通过</div>
 </div></div>
   </div>
 
   <div class="sc-block sc-code">
     <div class="sc-block-label">🎨 CSS</div>
-    <pre><code>.demo-reveal-stack{display:flex;flex-direction:column;gap:.4rem}.demo-rv-card{padding:.6rem .8rem;background:#fff;border-radius:8px;border:1px solid rgba(0,0,0,0.05);font-size:.68rem;color:#4b5563;opacity:0;transform:translateY(16px);animation:demo-rv .6s cubic-bezier(.16,1,.3,1) forwards}.demo-rv-card:nth-child(2){animation-delay:.15s}.demo-rv-card:nth-child(3){animation-delay:.3s}@keyframes demo-rv{to{opacity:1;transform:translateY(0)}}</code></pre>
+    <pre><code>.demo-reveal-stack{display:flex;flex-direction:column;gap:.45rem}.demo-rv-card{padding:.65rem .9rem;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,0.05);font-size:.75rem;color:#4b5563;opacity:0;transform:translateY(18px);animation:demo-rv .6s cubic-bezier(.16,1,.3,1) forwards}.demo-rv-card:nth-child(2){animation-delay:.15s}.demo-rv-card:nth-child(3){animation-delay:.3s}@keyframes demo-rv{to{opacity:1;transform:translateY(0)}}</code></pre>
   </div>
 
   <div class="sc-interaction">
     <span class="sc-block-label">🖱️ 交互说明</span>
-    <span>IntersectionObserver 自动检测滚动触发；stagger 延迟逐条渐显；2.5s 安全兜底；所有 JS try/catch</span>
+    <span>IntersectionObserver 自动检测滚动触发；stagger 延迟逐条渐显；2.5s 安全兜底；所有 JS 代码 try/catch 包裹</span>
   </div>
+
+  <!-- Gradient divider between components -->
+  <div class="sc-divider"></div>
 </section>
 
   <div class="footer">
-    <p>digital-store visual component library · auto-sync with yvonneygb.github.io/digital-store</p>
+    <p>digital-store visual component library · yvonneygb.github.io/visual-component-all · auto-sync</p>
   </div>
 </main>
 
 <script>
 try{
-  const s=document.querySelectorAll('.sc-section');
-  const l=document.querySelectorAll('.sn-link');
-  const o=new IntersectionObserver(function(e){
+  var ss=document.querySelectorAll('.sc-section');
+  var ll=document.querySelectorAll('.sn-link');
+  var oo=new IntersectionObserver(function(e){
     e.forEach(function(x){
       if(x.isIntersecting){
-        l.forEach(function(i){i.classList.remove('active')});
+        ll.forEach(function(i){i.classList.remove('active')});
         var a=document.querySelector('.sn-link[href="#'+x.target.id+'"]');
         if(a)a.classList.add('active');
       }
     });
   },{threshold:0.25});
-  s.forEach(function(x){o.observe(x)});
+  ss.forEach(function(x){oo.observe(x)});
 }catch(e){}
 </script>
 </body>
